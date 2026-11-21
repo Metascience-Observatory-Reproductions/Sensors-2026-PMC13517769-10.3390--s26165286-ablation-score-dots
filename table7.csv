@@ -1,0 +1,11 @@
+Variant,Acc. mean,Acc. SD,Macro-F1 mean,Macro-F1 SD,AUC mean,AUC SD,PR-AUC mean,PR-AUC SD,Conf. mean,Conf. SD
+w/o Theory-Guided Textual Encoding,0.831,0.009,0.808,0.010,0.857,0.009,0.829,0.011,0.842,0.009
+w/o Temporal Behavior Modeling,0.846,0.008,0.821,0.010,0.839,0.010,0.812,0.012,0.826,0.010
+w/o Reliability Estimation,0.852,0.008,0.827,0.009,0.861,0.009,0.835,0.010,0.831,0.009
+w/o Cross-Modal Interaction,0.838,0.009,0.815,0.010,0.849,0.010,0.821,0.011,0.817,0.010
+w/o Multitask Learning,0.844,0.008,0.819,0.010,0.852,0.009,0.826,0.011,0.829,0.009
+w/o Theory Consistency Constraint,0.856,0.008,0.832,0.009,0.866,0.008,0.841,0.010,0.846,0.008
+w/o Quality Cue Input,0.849,0.008,0.824,0.009,0.858,0.009,0.833,0.010,0.822,0.009
+w/o Teacher Feedback Branch,0.861,0.007,0.839,0.008,0.872,0.008,0.847,0.009,0.851,0.008
+Text + Behavior Only,0.854,0.008,0.831,0.009,0.869,0.008,0.844,0.010,0.849,0.008
+Full MLBS-Net,0.872,0.006,0.855,0.007,0.891,0.006,0.867,0.008,0.884,0.006

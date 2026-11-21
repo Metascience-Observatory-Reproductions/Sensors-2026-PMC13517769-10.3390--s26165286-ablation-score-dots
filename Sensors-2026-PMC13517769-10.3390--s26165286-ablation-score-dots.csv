@@ -1,0 +1,1501 @@
+figure,page,metric,variant,dot,draw_order,x_pt,y_pt,value
+Figure 6,26,Acc.,w/o Textual Encoding,1,389,196.5603,653.6690,0.8354704
+Figure 6,26,Acc.,w/o Textual Encoding,2,390,197.5534,659.6292,0.8297556
+Figure 6,26,Acc.,w/o Textual Encoding,3,391,196.9689,652.2519,0.8368292
+Figure 6,26,Acc.,w/o Textual Encoding,4,392,196.2155,644.0356,0.8447073
+Figure 6,26,Acc.,w/o Textual Encoding,5,393,196.1824,660.5292,0.8288926
+Figure 6,26,Acc.,w/o Textual Encoding,6,394,196.6755,660.5290,0.8288928
+Figure 6,26,Acc.,w/o Textual Encoding,7,395,197.4816,643.5082,0.8452130
+Figure 6,26,Acc.,w/o Textual Encoding,8,396,197.3435,651.1279,0.8379070
+Figure 6,26,Acc.,w/o Textual Encoding,9,397,197.4882,662.7379,0.8267748
+Figure 6,26,Acc.,w/o Textual Encoding,10,398,197.0029,653.2386,0.8358831
+Figure 6,26,Acc.,w/o Textual Encoding,11,399,196.8650,662.6810,0.8268294
+Figure 6,26,Acc.,w/o Textual Encoding,12,400,196.3414,662.7028,0.8268085
+Figure 6,26,Acc.,w/o Textual Encoding,13,401,196.6647,656.0601,0.8331778
+Figure 6,26,Acc.,w/o Textual Encoding,14,402,196.8540,676.2900,0.8137806
+Figure 6,26,Acc.,w/o Textual Encoding,15,403,196.2362,674.5220,0.8154758
+Figure 6,26,Acc.,w/o Textual Encoding,16,404,196.4723,663.6091,0.8259395
+Figure 6,26,Acc.,w/o Textual Encoding,17,405,197.1477,667.8381,0.8218846
+Figure 6,26,Acc.,w/o Textual Encoding,18,406,197.3935,655.3817,0.8338283
+Figure 6,26,Acc.,w/o Textual Encoding,19,407,197.8633,666.8543,0.8228279
+Figure 6,26,Acc.,w/o Textual Encoding,20,408,197.7467,671.5876,0.8182894
+Figure 6,26,Acc.,w/o Textual Encoding,21,409,197.2270,644.5742,0.8441909
+Figure 6,26,Acc.,w/o Textual Encoding,22,410,196.8311,660.4504,0.8289681
+Figure 6,26,Acc.,w/o Textual Encoding,23,411,197.2156,657.6974,0.8316079
+Figure 6,26,Acc.,w/o Textual Encoding,24,412,197.4829,671.7044,0.8181774
+Figure 6,26,Acc.,w/o Textual Encoding,25,413,196.2894,663.4410,0.8261007
+Figure 6,26,Acc.,w/o Textual Encoding,26,414,196.8109,657.2900,0.8319985
+Figure 6,26,Acc.,w/o Textual Encoding,27,415,197.5798,669.1348,0.8206412
+Figure 6,26,Acc.,w/o Textual Encoding,28,416,196.7642,654.8047,0.8343815
+Figure 6,26,Acc.,w/o Textual Encoding,29,417,197.1006,663.9690,0.8255944
+Figure 6,26,Acc.,w/o Textual Encoding,30,418,197.1290,661.0692,0.8283749
+Figure 6,26,Acc.,w/o Behavior Modeling,1,419,201.1772,640.5975,0.8480039
+Figure 6,26,Acc.,w/o Behavior Modeling,2,420,201.4952,639.7969,0.8487716
+Figure 6,26,Acc.,w/o Behavior Modeling,3,421,201.4456,648.3611,0.8405598
+Figure 6,26,Acc.,w/o Behavior Modeling,4,422,200.8941,640.7496,0.8478580
+Figure 6,26,Acc.,w/o Behavior Modeling,5,423,200.8906,640.2422,0.8483446
+Figure 6,26,Acc.,w/o Behavior Modeling,6,424,202.3349,648.6475,0.8402852
+Figure 6,26,Acc.,w/o Behavior Modeling,7,425,201.3357,627.1204,0.8609263
+Figure 6,26,Acc.,w/o Behavior Modeling,8,426,201.7739,638.7340,0.8497907
+Figure 6,26,Acc.,w/o Behavior Modeling,9,427,201.3816,652.6270,0.8364696
+Figure 6,26,Acc.,w/o Behavior Modeling,10,428,202.5298,637.2095,0.8512525
+Figure 6,26,Acc.,w/o Behavior Modeling,11,429,201.3111,650.8196,0.8382026
+Figure 6,26,Acc.,w/o Behavior Modeling,12,430,201.6158,636.1204,0.8522967
+Figure 6,26,Acc.,w/o Behavior Modeling,13,431,202.4082,633.0208,0.8552688
+Figure 6,26,Acc.,w/o Behavior Modeling,14,432,202.3532,649.5347,0.8394346
+Figure 6,26,Acc.,w/o Behavior Modeling,15,433,201.1801,634.6496,0.8537070
+Figure 6,26,Acc.,w/o Behavior Modeling,16,434,202.2829,639.2435,0.8493022
+Figure 6,26,Acc.,w/o Behavior Modeling,17,435,201.6668,635.8287,0.8525765
+Figure 6,26,Acc.,w/o Behavior Modeling,18,436,201.7111,626.8617,0.8611743
+Figure 6,26,Acc.,w/o Behavior Modeling,19,437,201.0860,644.7348,0.8440369
+Figure 6,26,Acc.,w/o Behavior Modeling,20,438,200.9915,648.9761,0.8399702
+Figure 6,26,Acc.,w/o Behavior Modeling,21,439,202.1493,650.1090,0.8388839
+Figure 6,26,Acc.,w/o Behavior Modeling,22,440,201.7353,649.4941,0.8394735
+Figure 6,26,Acc.,w/o Behavior Modeling,23,441,201.6287,643.3307,0.8453832
+Figure 6,26,Acc.,w/o Behavior Modeling,24,442,202.1521,639.8411,0.8487292
+Figure 6,26,Acc.,w/o Behavior Modeling,25,443,202.2165,640.3789,0.8482135
+Figure 6,26,Acc.,w/o Behavior Modeling,26,444,201.1315,635.7859,0.8526175
+Figure 6,26,Acc.,w/o Behavior Modeling,27,445,201.9388,642.5789,0.8461041
+Figure 6,26,Acc.,w/o Behavior Modeling,28,446,201.0894,630.5599,0.8576283
+Figure 6,26,Acc.,w/o Behavior Modeling,29,447,202.1912,644.8955,0.8438828
+Figure 6,26,Acc.,w/o Behavior Modeling,30,448,202.0223,619.9918,0.8677614
+Figure 6,26,Acc.,w/o Reliability Est.,1,449,207.3279,643.3466,0.8453680
+Figure 6,26,Acc.,w/o Reliability Est.,2,450,205.7402,641.1037,0.8475186
+Figure 6,26,Acc.,w/o Reliability Est.,3,451,205.7189,630.1949,0.8579783
+Figure 6,26,Acc.,w/o Reliability Est.,4,452,206.1216,631.3373,0.8568830
+Figure 6,26,Acc.,w/o Reliability Est.,5,453,206.0850,636.6042,0.8518328
+Figure 6,26,Acc.,w/o Reliability Est.,6,454,206.0586,635.4509,0.8529386
+Figure 6,26,Acc.,w/o Reliability Est.,7,455,207.2378,625.7697,0.8622214
+Figure 6,26,Acc.,w/o Reliability Est.,8,456,206.0632,641.3655,0.8472675
+Figure 6,26,Acc.,w/o Reliability Est.,9,457,206.1033,631.8652,0.8563768
+Figure 6,26,Acc.,w/o Reliability Est.,10,458,206.9752,638.1168,0.8503825
+Figure 6,26,Acc.,w/o Reliability Est.,11,459,206.4213,638.2460,0.8502586
+Figure 6,26,Acc.,w/o Reliability Est.,12,460,207.0061,627.2623,0.8607903
+Figure 6,26,Acc.,w/o Reliability Est.,13,461,205.7338,629.5430,0.8586034
+Figure 6,26,Acc.,w/o Reliability Est.,14,462,206.4890,629.6424,0.8585081
+Figure 6,26,Acc.,w/o Reliability Est.,15,463,205.6770,625.5377,0.8624439
+Figure 6,26,Acc.,w/o Reliability Est.,16,464,205.7290,636.2546,0.8521681
+Figure 6,26,Acc.,w/o Reliability Est.,17,465,207.2382,630.7400,0.8574557
+Figure 6,26,Acc.,w/o Reliability Est.,18,466,205.8660,639.0185,0.8495179
+Figure 6,26,Acc.,w/o Reliability Est.,19,467,206.5692,633.7252,0.8545934
+Figure 6,26,Acc.,w/o Reliability Est.,20,468,206.3522,637.5156,0.8509589
+Figure 6,26,Acc.,w/o Reliability Est.,21,469,206.2382,635.6205,0.8527761
+Figure 6,26,Acc.,w/o Reliability Est.,22,470,207.2264,631.4641,0.8567614
+Figure 6,26,Acc.,w/o Reliability Est.,23,471,205.6560,643.2565,0.8454543
+Figure 6,26,Acc.,w/o Reliability Est.,24,472,206.8042,618.9721,0.8687392
+Figure 6,26,Acc.,w/o Reliability Est.,25,473,207.3401,644.8234,0.8439519
+Figure 6,26,Acc.,w/o Reliability Est.,26,474,206.6189,646.5603,0.8422865
+Figure 6,26,Acc.,w/o Reliability Est.,27,475,207.2925,626.7672,0.8612649
+Figure 6,26,Acc.,w/o Reliability Est.,28,476,205.7104,629.8246,0.8583333
+Figure 6,26,Acc.,w/o Reliability Est.,29,477,206.3660,631.2225,0.8569930
+Figure 6,26,Acc.,w/o Reliability Est.,30,478,206.0822,631.1873,0.8570268
+Figure 6,26,Acc.,w/o Cross-Modal Int.,1,479,211.6936,651.6192,0.8374359
+Figure 6,26,Acc.,w/o Cross-Modal Int.,2,480,212.1416,642.0656,0.8465963
+Figure 6,26,Acc.,w/o Cross-Modal Int.,3,481,210.8453,660.2832,0.8291285
+Figure 6,26,Acc.,w/o Cross-Modal Int.,4,482,211.5565,646.2997,0.8425364
+Figure 6,26,Acc.,w/o Cross-Modal Int.,5,483,210.7408,656.0080,0.8332277
+Figure 6,26,Acc.,w/o Cross-Modal Int.,6,484,211.3976,658.4730,0.8308642
+Figure 6,26,Acc.,w/o Cross-Modal Int.,7,485,211.2163,652.0355,0.8370368
+Figure 6,26,Acc.,w/o Cross-Modal Int.,8,486,212.1250,660.7480,0.8286828
+Figure 6,26,Acc.,w/o Cross-Modal Int.,9,487,211.4749,656.2276,0.8330172
+Figure 6,26,Acc.,w/o Cross-Modal Int.,10,488,211.0116,662.2745,0.8272191
+Figure 6,26,Acc.,w/o Cross-Modal Int.,11,489,210.5906,632.5892,0.8556826
+Figure 6,26,Acc.,w/o Cross-Modal Int.,12,490,210.6570,650.6998,0.8383174
+Figure 6,26,Acc.,w/o Cross-Modal Int.,13,491,210.7895,657.5987,0.8317025
+Figure 6,26,Acc.,w/o Cross-Modal Int.,14,492,210.8354,649.0223,0.8399259
+Figure 6,26,Acc.,w/o Cross-Modal Int.,15,493,211.9079,652.0852,0.8369891
+Figure 6,26,Acc.,w/o Cross-Modal Int.,16,494,211.3903,653.1050,0.8360113
+Figure 6,26,Acc.,w/o Cross-Modal Int.,17,495,211.3226,645.2661,0.8435275
+Figure 6,26,Acc.,w/o Cross-Modal Int.,18,496,210.5918,643.9207,0.8448175
+Figure 6,26,Acc.,w/o Cross-Modal Int.,19,497,211.9249,656.0104,0.8332254
+Figure 6,26,Acc.,w/o Cross-Modal Int.,20,498,211.6793,656.4357,0.8328176
+Figure 6,26,Acc.,w/o Cross-Modal Int.,21,499,210.5075,653.6126,0.8355245
+Figure 6,26,Acc.,w/o Cross-Modal Int.,22,500,211.6525,672.6375,0.8172827
+Figure 6,26,Acc.,w/o Cross-Modal Int.,23,501,211.3587,665.2530,0.8243633
+Figure 6,26,Acc.,w/o Cross-Modal Int.,24,502,210.5327,638.2009,0.8503018
+Figure 6,26,Acc.,w/o Cross-Modal Int.,25,503,211.2062,635.5906,0.8528047
+Figure 6,26,Acc.,w/o Cross-Modal Int.,26,504,211.2534,653.3684,0.8357587
+Figure 6,26,Acc.,w/o Cross-Modal Int.,27,505,210.6830,645.6191,0.8431890
+Figure 6,26,Acc.,w/o Cross-Modal Int.,28,506,212.0780,648.1093,0.8408013
+Figure 6,26,Acc.,w/o Cross-Modal Int.,29,507,211.9068,622.1313,0.8657100
+Figure 6,26,Acc.,w/o Cross-Modal Int.,30,508,211.5831,640.5221,0.8480762
+Figure 6,26,Acc.,w/o Multitask Learning,1,509,215.9829,638.4574,0.8500559
+Figure 6,26,Acc.,w/o Multitask Learning,2,510,215.8926,652.4673,0.8366227
+Figure 6,26,Acc.,w/o Multitask Learning,3,511,216.3204,637.5178,0.8509569
+Figure 6,26,Acc.,w/o Multitask Learning,4,512,216.1316,633.4626,0.8548451
+Figure 6,26,Acc.,w/o Multitask Learning,5,513,215.2675,641.3238,0.8473075
+Figure 6,26,Acc.,w/o Multitask Learning,6,514,216.0727,629.1144,0.8590144
+Figure 6,26,Acc.,w/o Multitask Learning,7,515,216.5984,651.2293,0.8378097
+Figure 6,26,Acc.,w/o Multitask Learning,8,516,215.9775,655.1580,0.8340428
+Figure 6,26,Acc.,w/o Multitask Learning,9,517,215.2490,659.6139,0.8297703
+Figure 6,26,Acc.,w/o Multitask Learning,10,518,216.5624,632.2911,0.8559684
+Figure 6,26,Acc.,w/o Multitask Learning,11,519,215.5162,639.3136,0.8492350
+Figure 6,26,Acc.,w/o Multitask Learning,12,520,215.6186,645.2370,0.8435554
+Figure 6,26,Acc.,w/o Multitask Learning,13,521,215.4507,642.4373,0.8462398
+Figure 6,26,Acc.,w/o Multitask Learning,14,522,215.7467,654.1636,0.8349962
+Figure 6,26,Acc.,w/o Multitask Learning,15,523,216.5096,624.3672,0.8635661
+Figure 6,26,Acc.,w/o Multitask Learning,16,524,216.0851,643.6951,0.8450338
+Figure 6,26,Acc.,w/o Multitask Learning,17,525,215.5226,643.8605,0.8448752
+Figure 6,26,Acc.,w/o Multitask Learning,18,526,216.7262,638.7178,0.8498062
+Figure 6,26,Acc.,w/o Multitask Learning,19,527,216.7293,640.7599,0.8478482
+Figure 6,26,Acc.,w/o Multitask Learning,20,528,216.7132,642.9053,0.8457911
+Figure 6,26,Acc.,w/o Multitask Learning,21,529,215.5832,651.3685,0.8376763
+Figure 6,26,Acc.,w/o Multitask Learning,22,530,215.9632,640.8395,0.8477718
+Figure 6,26,Acc.,w/o Multitask Learning,23,531,216.9178,629.0707,0.8590563
+Figure 6,26,Acc.,w/o Multitask Learning,24,532,216.5369,633.5478,0.8547635
+Figure 6,26,Acc.,w/o Multitask Learning,25,533,215.2047,631.4806,0.8567456
+Figure 6,26,Acc.,w/o Multitask Learning,26,534,215.2727,649.0385,0.8399103
+Figure 6,26,Acc.,w/o Multitask Learning,27,535,215.9859,653.0299,0.8360832
+Figure 6,26,Acc.,w/o Multitask Learning,28,536,216.7823,645.8227,0.8429938
+Figure 6,26,Acc.,w/o Multitask Learning,29,537,216.1196,644.3083,0.8444459
+Figure 6,26,Acc.,w/o Multitask Learning,30,538,216.0465,635.6439,0.8527536
+Figure 6,26,Acc.,w/o Theory Consist.,1,539,220.1143,639.9611,0.8486142
+Figure 6,26,Acc.,w/o Theory Consist.,2,540,221.1004,643.5358,0.8451865
+Figure 6,26,Acc.,w/o Theory Consist.,3,541,221.3961,640.4003,0.8481930
+Figure 6,26,Acc.,w/o Theory Consist.,4,542,220.6061,623.4672,0.8644291
+Figure 6,26,Acc.,w/o Theory Consist.,5,543,221.3129,640.1794,0.8484048
+Figure 6,26,Acc.,w/o Theory Consist.,6,544,221.6507,610.2950,0.8770591
+Figure 6,26,Acc.,w/o Theory Consist.,7,545,220.2901,628.1422,0.8599466
+Figure 6,26,Acc.,w/o Theory Consist.,8,546,220.8617,630.7159,0.8574787
+Figure 6,26,Acc.,w/o Theory Consist.,9,547,220.4392,639.4197,0.8491332
+Figure 6,26,Acc.,w/o Theory Consist.,10,548,221.3438,626.4151,0.8616026
+Figure 6,26,Acc.,w/o Theory Consist.,11,549,220.9588,637.0609,0.8513950
+Figure 6,26,Acc.,w/o Theory Consist.,12,550,221.0607,631.2401,0.8569761
+Figure 6,26,Acc.,w/o Theory Consist.,13,551,221.3528,610.8982,0.8764808
+Figure 6,26,Acc.,w/o Theory Consist.,14,552,220.6339,633.0595,0.8552316
+Figure 6,26,Acc.,w/o Theory Consist.,15,553,221.5624,622.6692,0.8651943
+Figure 6,26,Acc.,w/o Theory Consist.,16,554,220.8790,638.1249,0.8503747
+Figure 6,26,Acc.,w/o Theory Consist.,17,555,220.2082,632.5500,0.8557202
+Figure 6,26,Acc.,w/o Theory Consist.,18,556,221.1704,617.4835,0.8701665
+Figure 6,26,Acc.,w/o Theory Consist.,19,557,221.3445,637.4891,0.8509843
+Figure 6,26,Acc.,w/o Theory Consist.,20,558,220.4922,617.1360,0.8704997
+Figure 6,26,Acc.,w/o Theory Consist.,21,559,221.4588,626.3530,0.8616621
+Figure 6,26,Acc.,w/o Theory Consist.,22,560,221.5464,636.9510,0.8515003
+Figure 6,26,Acc.,w/o Theory Consist.,23,561,220.4209,626.9816,0.8610593
+Figure 6,26,Acc.,w/o Theory Consist.,24,562,221.6848,624.1436,0.8637805
+Figure 6,26,Acc.,w/o Theory Consist.,25,563,220.1774,627.0700,0.8609746
+Figure 6,26,Acc.,w/o Theory Consist.,26,564,220.2870,645.3591,0.8434383
+Figure 6,26,Acc.,w/o Theory Consist.,27,565,220.2552,638.3248,0.8501830
+Figure 6,26,Acc.,w/o Theory Consist.,28,566,221.5247,634.3232,0.8540200
+Figure 6,26,Acc.,w/o Theory Consist.,29,567,221.0959,632.8790,0.8554047
+Figure 6,26,Acc.,w/o Theory Consist.,30,568,220.1977,627.0795,0.8609655
+Figure 6,26,Acc.,w/o Quality Cue,1,569,225.4828,636.4827,0.8519494
+Figure 6,26,Acc.,w/o Quality Cue,2,570,225.7958,642.8405,0.8458533
+Figure 6,26,Acc.,w/o Quality Cue,3,571,224.8446,639.3188,0.8492299
+Figure 6,26,Acc.,w/o Quality Cue,4,572,226.2736,628.8920,0.8592276
+Figure 6,26,Acc.,w/o Quality Cue,5,573,226.1326,637.9643,0.8505287
+Figure 6,26,Acc.,w/o Quality Cue,6,574,225.5989,639.1713,0.8493714
+Figure 6,26,Acc.,w/o Quality Cue,7,575,226.4251,650.9045,0.8381211
+Figure 6,26,Acc.,w/o Quality Cue,8,576,225.4425,633.3324,0.8549700
+Figure 6,26,Acc.,w/o Quality Cue,9,577,226.4555,634.1732,0.8541638
+Figure 6,26,Acc.,w/o Quality Cue,10,578,225.8899,621.5098,0.8663060
+Figure 6,26,Acc.,w/o Quality Cue,11,579,225.8305,642.1266,0.8465377
+Figure 6,26,Acc.,w/o Quality Cue,12,580,224.9921,637.7303,0.8507531
+Figure 6,26,Acc.,w/o Quality Cue,13,581,226.2727,637.4780,0.8509950
+Figure 6,26,Acc.,w/o Quality Cue,14,582,225.4599,626.3974,0.8616195
+Figure 6,26,Acc.,w/o Quality Cue,15,583,224.9855,640.3539,0.8482375
+Figure 6,26,Acc.,w/o Quality Cue,16,584,224.7178,637.2308,0.8512321
+Figure 6,26,Acc.,w/o Quality Cue,17,585,225.6965,634.4868,0.8538631
+Figure 6,26,Acc.,w/o Quality Cue,18,586,225.6386,638.0018,0.8504928
+Figure 6,26,Acc.,w/o Quality Cue,19,587,225.9819,643.2835,0.8454285
+Figure 6,26,Acc.,w/o Quality Cue,20,588,226.2876,637.9393,0.8505527
+Figure 6,26,Acc.,w/o Quality Cue,21,589,224.8373,630.6010,0.8575890
+Figure 6,26,Acc.,w/o Quality Cue,22,590,226.0036,648.1234,0.8407878
+Figure 6,26,Acc.,w/o Quality Cue,23,591,225.0305,638.4493,0.8500637
+Figure 6,26,Acc.,w/o Quality Cue,24,592,226.2302,645.4001,0.8433990
+Figure 6,26,Acc.,w/o Quality Cue,25,593,226.1603,629.5879,0.8585604
+Figure 6,26,Acc.,w/o Quality Cue,26,594,225.6626,652.2673,0.8368145
+Figure 6,26,Acc.,w/o Quality Cue,27,595,225.9656,644.2220,0.8445286
+Figure 6,26,Acc.,w/o Quality Cue,28,596,225.2575,636.4114,0.8520177
+Figure 6,26,Acc.,w/o Quality Cue,29,597,225.5380,626.4968,0.8615242
+Figure 6,26,Acc.,w/o Quality Cue,30,598,226.1649,640.1072,0.8484740
+Figure 6,26,Acc.,w/o Teacher Feedback,1,599,230.2863,631.6104,0.8566211
+Figure 6,26,Acc.,w/o Teacher Feedback,2,600,230.1048,624.1539,0.8637707
+Figure 6,26,Acc.,w/o Teacher Feedback,3,601,230.3488,623.4368,0.8644582
+Figure 6,26,Acc.,w/o Teacher Feedback,4,602,230.9463,625.1404,0.8628247
+Figure 6,26,Acc.,w/o Teacher Feedback,5,603,230.0644,631.0610,0.8571479
+Figure 6,26,Acc.,w/o Teacher Feedback,6,604,229.7757,631.9467,0.8562987
+Figure 6,26,Acc.,w/o Teacher Feedback,7,605,230.7384,627.2300,0.8608212
+Figure 6,26,Acc.,w/o Teacher Feedback,8,606,230.9422,618.4820,0.8692091
+Figure 6,26,Acc.,w/o Teacher Feedback,9,607,229.6449,623.0750,0.8648052
+Figure 6,26,Acc.,w/o Teacher Feedback,10,608,229.8939,629.7491,0.8584057
+Figure 6,26,Acc.,w/o Teacher Feedback,11,609,229.7188,621.4097,0.8664020
+Figure 6,26,Acc.,w/o Teacher Feedback,12,610,230.0872,647.8392,0.8410603
+Figure 6,26,Acc.,w/o Teacher Feedback,13,611,230.2704,618.6569,0.8690414
+Figure 6,26,Acc.,w/o Teacher Feedback,14,612,230.8042,639.7443,0.8488220
+Figure 6,26,Acc.,w/o Teacher Feedback,15,613,230.6295,629.6895,0.8584629
+Figure 6,26,Acc.,w/o Teacher Feedback,16,614,230.5755,635.2177,0.8531623
+Figure 6,26,Acc.,w/o Teacher Feedback,17,615,230.0951,636.4953,0.8519373
+Figure 6,26,Acc.,w/o Teacher Feedback,18,616,230.9699,618.5688,0.8691258
+Figure 6,26,Acc.,w/o Teacher Feedback,19,617,230.3078,630.4579,0.8577262
+Figure 6,26,Acc.,w/o Teacher Feedback,20,618,231.2161,624.5138,0.8634256
+Figure 6,26,Acc.,w/o Teacher Feedback,21,619,230.5991,627.3860,0.8606716
+Figure 6,26,Acc.,w/o Teacher Feedback,22,620,229.6907,623.5608,0.8643394
+Figure 6,26,Acc.,w/o Teacher Feedback,23,621,230.6743,626.4826,0.8615378
+Figure 6,26,Acc.,w/o Teacher Feedback,24,622,230.0464,636.4099,0.8520191
+Figure 6,26,Acc.,w/o Teacher Feedback,25,623,230.6924,619.7702,0.8679739
+Figure 6,26,Acc.,w/o Teacher Feedback,26,624,229.5894,630.6481,0.8575438
+Figure 6,26,Acc.,w/o Teacher Feedback,27,625,229.7777,638.4073,0.8501040
+Figure 6,26,Acc.,w/o Teacher Feedback,28,626,230.9955,630.1689,0.8580032
+Figure 6,26,Acc.,w/o Teacher Feedback,29,627,229.8712,616.0872,0.8715053
+Figure 6,26,Acc.,w/o Teacher Feedback,30,628,230.9620,620.8365,0.8669515
+Figure 6,26,Acc.,Text + Behavior Only,1,629,234.7340,633.2992,0.8550018
+Figure 6,26,Acc.,Text + Behavior Only,2,630,235.3843,637.9267,0.8505648
+Figure 6,26,Acc.,Text + Behavior Only,3,631,235.4760,633.3236,0.8549784
+Figure 6,26,Acc.,Text + Behavior Only,4,632,235.1514,629.8110,0.8583464
+Figure 6,26,Acc.,Text + Behavior Only,5,633,234.7806,633.9363,0.8543909
+Figure 6,26,Acc.,Text + Behavior Only,6,634,234.6148,634.0053,0.8543248
+Figure 6,26,Acc.,Text + Behavior Only,7,635,234.2939,640.2010,0.8483841
+Figure 6,26,Acc.,Text + Behavior Only,8,636,234.7781,639.8748,0.8486969
+Figure 6,26,Acc.,Text + Behavior Only,9,637,235.4027,646.0465,0.8427792
+Figure 6,26,Acc.,Text + Behavior Only,10,638,235.9128,619.7465,0.8679966
+Figure 6,26,Acc.,Text + Behavior Only,11,639,235.7927,644.7220,0.8440491
+Figure 6,26,Acc.,Text + Behavior Only,12,640,235.6047,640.1252,0.8484568
+Figure 6,26,Acc.,Text + Behavior Only,13,641,235.6447,640.3380,0.8482528
+Figure 6,26,Acc.,Text + Behavior Only,14,642,235.4239,626.8773,0.8611594
+Figure 6,26,Acc.,Text + Behavior Only,15,643,234.7001,636.8049,0.8516404
+Figure 6,26,Acc.,Text + Behavior Only,16,644,235.8571,623.9335,0.8639820
+Figure 6,26,Acc.,Text + Behavior Only,17,645,235.4342,639.9632,0.8486121
+Figure 6,26,Acc.,Text + Behavior Only,18,646,235.2369,632.0162,0.8562320
+Figure 6,26,Acc.,Text + Behavior Only,19,647,234.4330,641.3137,0.8473172
+Figure 6,26,Acc.,Text + Behavior Only,20,648,235.0341,616.4461,0.8711612
+Figure 6,26,Acc.,Text + Behavior Only,21,649,235.0579,644.2526,0.8444992
+Figure 6,26,Acc.,Text + Behavior Only,22,650,235.7809,631.7590,0.8564786
+Figure 6,26,Acc.,Text + Behavior Only,23,651,235.2122,629.0562,0.8590702
+Figure 6,26,Acc.,Text + Behavior Only,24,652,234.9149,630.8915,0.8573104
+Figure 6,26,Acc.,Text + Behavior Only,25,653,235.9816,635.8900,0.8525177
+Figure 6,26,Acc.,Text + Behavior Only,26,654,234.4325,635.4272,0.8529614
+Figure 6,26,Acc.,Text + Behavior Only,27,655,234.9903,633.9785,0.8543505
+Figure 6,26,Acc.,Text + Behavior Only,28,656,234.3097,635.5706,0.8528239
+Figure 6,26,Acc.,Text + Behavior Only,29,657,235.5579,626.3020,0.8617110
+Figure 6,26,Acc.,Text + Behavior Only,30,658,235.8766,615.9007,0.8716842
+Figure 6,26,Acc.,Full MLBS-Net,1,659,239.5049,622.8934,0.8649793
+Figure 6,26,Acc.,Full MLBS-Net,2,660,240.5393,626.8474,0.8611881
+Figure 6,26,Acc.,Full MLBS-Net,3,661,239.5267,612.1831,0.8752487
+Figure 6,26,Acc.,Full MLBS-Net,4,662,240.6331,610.8209,0.8765549
+Figure 6,26,Acc.,Full MLBS-Net,5,663,240.3526,619.1789,0.8685409
+Figure 6,26,Acc.,Full MLBS-Net,6,664,240.4437,631.7850,0.8564537
+Figure 6,26,Acc.,Full MLBS-Net,7,665,239.0363,618.9895,0.8687225
+Figure 6,26,Acc.,Full MLBS-Net,8,666,240.7261,613.1196,0.8743508
+Figure 6,26,Acc.,Full MLBS-Net,9,667,240.3038,624.8257,0.8631265
+Figure 6,26,Acc.,Full MLBS-Net,10,668,239.5491,614.4240,0.8731001
+Figure 6,26,Acc.,Full MLBS-Net,11,669,240.4875,615.6671,0.8719081
+Figure 6,26,Acc.,Full MLBS-Net,12,670,239.5076,611.9464,0.8754758
+Figure 6,26,Acc.,Full MLBS-Net,13,671,240.5651,614.8230,0.8727175
+Figure 6,26,Acc.,Full MLBS-Net,14,672,239.2054,621.6603,0.8661616
+Figure 6,26,Acc.,Full MLBS-Net,15,673,240.2627,608.0837,0.8791794
+Figure 6,26,Acc.,Full MLBS-Net,16,674,239.9711,616.5633,0.8710488
+Figure 6,26,Acc.,Full MLBS-Net,17,675,239.1767,615.7421,0.8718362
+Figure 6,26,Acc.,Full MLBS-Net,18,676,239.4367,621.4113,0.8664004
+Figure 6,26,Acc.,Full MLBS-Net,19,677,239.0262,618.3452,0.8693403
+Figure 6,26,Acc.,Full MLBS-Net,20,678,239.8425,621.1080,0.8666912
+Figure 6,26,Acc.,Full MLBS-Net,21,679,239.5429,616.6535,0.8709624
+Figure 6,26,Acc.,Full MLBS-Net,22,680,240.0743,604.8602,0.8822703
+Figure 6,26,Acc.,Full MLBS-Net,23,681,239.5357,624.1561,0.8637686
+Figure 6,26,Acc.,Full MLBS-Net,24,682,239.5405,625.6683,0.8623186
+Figure 6,26,Acc.,Full MLBS-Net,25,683,240.3333,606.3654,0.8808270
+Figure 6,26,Acc.,Full MLBS-Net,26,684,239.0902,616.8812,0.8707441
+Figure 6,26,Acc.,Full MLBS-Net,27,685,240.6190,619.7581,0.8679856
+Figure 6,26,Acc.,Full MLBS-Net,28,686,240.5284,609.0640,0.8782394
+Figure 6,26,Acc.,Full MLBS-Net,29,687,240.1985,619.3610,0.8683663
+Figure 6,26,Acc.,Full MLBS-Net,30,688,240.0651,604.1449,0.8829561
+Figure 6,26,Macro-F1,w/o Textual Encoding,1,689,257.2936,688.5941,0.8019829
+Figure 6,26,Macro-F1,w/o Textual Encoding,2,690,256.0291,663.0007,0.8265228
+Figure 6,26,Macro-F1,w/o Textual Encoding,3,691,255.8389,682.4594,0.8078651
+Figure 6,26,Macro-F1,w/o Textual Encoding,4,692,256.1261,693.3498,0.7974230
+Figure 6,26,Macro-F1,w/o Textual Encoding,5,693,257.1189,673.7401,0.8162255
+Figure 6,26,Macro-F1,w/o Textual Encoding,6,694,255.7597,695.0511,0.7957916
+Figure 6,26,Macro-F1,w/o Textual Encoding,7,695,256.7401,680.1403,0.8100887
+Figure 6,26,Macro-F1,w/o Textual Encoding,8,696,257.4781,702.7566,0.7884034
+Figure 6,26,Macro-F1,w/o Textual Encoding,9,697,257.2282,696.1707,0.7947182
+Figure 6,26,Macro-F1,w/o Textual Encoding,10,698,256.6303,680.2655,0.8099687
+Figure 6,26,Macro-F1,w/o Textual Encoding,11,699,255.8115,674.6169,0.8153847
+Figure 6,26,Macro-F1,w/o Textual Encoding,12,700,257.1847,680.5314,0.8097138
+Figure 6,26,Macro-F1,w/o Textual Encoding,13,701,256.7690,683.5247,0.8068436
+Figure 6,26,Macro-F1,w/o Textual Encoding,14,702,255.9032,685.4589,0.8049891
+Figure 6,26,Macro-F1,w/o Textual Encoding,15,703,255.8656,697.7385,0.7932149
+Figure 6,26,Macro-F1,w/o Textual Encoding,16,704,257.3246,689.8260,0.8008017
+Figure 6,26,Macro-F1,w/o Textual Encoding,17,705,256.8946,687.1227,0.8033938
+Figure 6,26,Macro-F1,w/o Textual Encoding,18,706,257.1809,671.2935,0.8185714
+Figure 6,26,Macro-F1,w/o Textual Encoding,19,707,257.2698,678.7349,0.8114363
+Figure 6,26,Macro-F1,w/o Textual Encoding,20,708,256.7203,700.7058,0.7903697
+Figure 6,26,Macro-F1,w/o Textual Encoding,21,709,256.6232,678.9386,0.8112410
+Figure 6,26,Macro-F1,w/o Textual Encoding,22,710,256.4675,686.3347,0.8041493
+Figure 6,26,Macro-F1,w/o Textual Encoding,23,711,256.2645,689.3784,0.8012309
+Figure 6,26,Macro-F1,w/o Textual Encoding,24,712,256.4750,675.9393,0.8141168
+Figure 6,26,Macro-F1,w/o Textual Encoding,25,713,257.0818,671.5660,0.8183101
+Figure 6,26,Macro-F1,w/o Textual Encoding,26,714,256.7743,672.6060,0.8173129
+Figure 6,26,Macro-F1,w/o Textual Encoding,27,715,257.2940,691.0710,0.7996079
+Figure 6,26,Macro-F1,w/o Textual Encoding,28,716,256.4907,685.5435,0.8049080
+Figure 6,26,Macro-F1,w/o Textual Encoding,29,717,256.7835,678.8638,0.8113127
+Figure 6,26,Macro-F1,w/o Textual Encoding,30,718,256.8268,672.1443,0.8177556
+Figure 6,26,Macro-F1,w/o Behavior Modeling,1,719,261.5256,662.2354,0.8272567
+Figure 6,26,Macro-F1,w/o Behavior Modeling,2,720,261.7240,677.7001,0.8124285
+Figure 6,26,Macro-F1,w/o Behavior Modeling,3,721,260.8919,679.9293,0.8102911
+Figure 6,26,Macro-F1,w/o Behavior Modeling,4,722,261.3837,663.7288,0.8258248
+Figure 6,26,Macro-F1,w/o Behavior Modeling,5,723,260.6537,671.0911,0.8187654
+Figure 6,26,Macro-F1,w/o Behavior Modeling,6,724,261.1550,661.3141,0.8281400
+Figure 6,26,Macro-F1,w/o Behavior Modeling,7,725,261.3395,663.8251,0.8257324
+Figure 6,26,Macro-F1,w/o Behavior Modeling,8,726,261.6338,669.5201,0.8202718
+Figure 6,26,Macro-F1,w/o Behavior Modeling,9,727,262.1674,677.5920,0.8125321
+Figure 6,26,Macro-F1,w/o Behavior Modeling,10,728,261.5416,684.5594,0.8058515
+Figure 6,26,Macro-F1,w/o Behavior Modeling,11,729,261.7972,673.4175,0.8165348
+Figure 6,26,Macro-F1,w/o Behavior Modeling,12,730,261.3727,659.8290,0.8295640
+Figure 6,26,Macro-F1,w/o Behavior Modeling,13,731,261.6014,666.5278,0.8231409
+Figure 6,26,Macro-F1,w/o Behavior Modeling,14,732,260.5941,681.7528,0.8085426
+Figure 6,26,Macro-F1,w/o Behavior Modeling,15,733,260.9222,666.9545,0.8227318
+Figure 6,26,Macro-F1,w/o Behavior Modeling,16,734,261.1144,664.7421,0.8248532
+Figure 6,26,Macro-F1,w/o Behavior Modeling,17,735,261.3123,677.9786,0.8121614
+Figure 6,26,Macro-F1,w/o Behavior Modeling,18,736,260.5488,667.1574,0.8225372
+Figure 6,26,Macro-F1,w/o Behavior Modeling,19,737,260.7176,668.1536,0.8215821
+Figure 6,26,Macro-F1,w/o Behavior Modeling,20,738,260.9623,680.6810,0.8095703
+Figure 6,26,Macro-F1,w/o Behavior Modeling,21,739,262.2049,665.0292,0.8245779
+Figure 6,26,Macro-F1,w/o Behavior Modeling,22,740,261.0598,662.9120,0.8266079
+Figure 6,26,Macro-F1,w/o Behavior Modeling,23,741,261.3293,657.4652,0.8318305
+Figure 6,26,Macro-F1,w/o Behavior Modeling,24,742,260.8179,657.7703,0.8315380
+Figure 6,26,Macro-F1,w/o Behavior Modeling,25,743,261.5596,683.1288,0.8072233
+Figure 6,26,Macro-F1,w/o Behavior Modeling,26,744,260.9692,678.5415,0.8116217
+Figure 6,26,Macro-F1,w/o Behavior Modeling,27,745,260.8374,663.3892,0.8261503
+Figure 6,26,Macro-F1,w/o Behavior Modeling,28,746,261.3911,663.4022,0.8261379
+Figure 6,26,Macro-F1,w/o Behavior Modeling,29,747,260.4770,663.3890,0.8261505
+Figure 6,26,Macro-F1,w/o Behavior Modeling,30,748,260.4808,628.5794,0.8595273
+Figure 6,26,Macro-F1,w/o Reliability Est.,1,749,265.6287,662.6180,0.8268898
+Figure 6,26,Macro-F1,w/o Reliability Est.,2,750,265.3026,670.9250,0.8189247
+Figure 6,26,Macro-F1,w/o Reliability Est.,3,751,265.4301,661.7916,0.8276822
+Figure 6,26,Macro-F1,w/o Reliability Est.,4,752,265.8430,668.8592,0.8209055
+Figure 6,26,Macro-F1,w/o Reliability Est.,5,753,266.6724,653.3503,0.8357761
+Figure 6,26,Macro-F1,w/o Reliability Est.,6,754,266.2600,663.8834,0.8256765
+Figure 6,26,Macro-F1,w/o Reliability Est.,7,755,266.1538,670.2515,0.8195705
+Figure 6,26,Macro-F1,w/o Reliability Est.,8,756,265.7618,665.5198,0.8241075
+Figure 6,26,Macro-F1,w/o Reliability Est.,9,757,266.9034,658.6272,0.8307163
+Figure 6,26,Macro-F1,w/o Reliability Est.,10,758,265.9470,667.7944,0.8219264
+Figure 6,26,Macro-F1,w/o Reliability Est.,11,759,265.3926,670.2208,0.8196000
+Figure 6,26,Macro-F1,w/o Reliability Est.,12,760,266.3405,660.2158,0.8291932
+Figure 6,26,Macro-F1,w/o Reliability Est.,13,761,265.4405,660.2037,0.8292047
+Figure 6,26,Macro-F1,w/o Reliability Est.,14,762,265.8543,667.2614,0.8224375
+Figure 6,26,Macro-F1,w/o Reliability Est.,15,763,266.1444,666.9244,0.8227607
+Figure 6,26,Macro-F1,w/o Reliability Est.,16,764,266.8005,660.3250,0.8290885
+Figure 6,26,Macro-F1,w/o Reliability Est.,17,765,266.1196,676.0953,0.8139673
+Figure 6,26,Macro-F1,w/o Reliability Est.,18,766,266.4929,675.7140,0.8143329
+Figure 6,26,Macro-F1,w/o Reliability Est.,19,767,267.0126,669.2466,0.8205341
+Figure 6,26,Macro-F1,w/o Reliability Est.,20,768,265.4720,664.5065,0.8250790
+Figure 6,26,Macro-F1,w/o Reliability Est.,21,769,265.7282,659.5848,0.8297982
+Figure 6,26,Macro-F1,w/o Reliability Est.,22,770,265.9426,648.6548,0.8402782
+Figure 6,26,Macro-F1,w/o Reliability Est.,23,771,265.9913,654.4528,0.8347190
+Figure 6,26,Macro-F1,w/o Reliability Est.,24,772,265.9720,664.0043,0.8255606
+Figure 6,26,Macro-F1,w/o Reliability Est.,25,773,266.8602,662.6815,0.8268289
+Figure 6,26,Macro-F1,w/o Reliability Est.,26,774,266.5140,671.9131,0.8179773
+Figure 6,26,Macro-F1,w/o Reliability Est.,27,775,266.3242,662.6768,0.8268334
+Figure 6,26,Macro-F1,w/o Reliability Est.,28,776,265.7902,665.2125,0.8244021
+Figure 6,26,Macro-F1,w/o Reliability Est.,29,777,266.7103,659.4739,0.8299045
+Figure 6,26,Macro-F1,w/o Reliability Est.,30,778,266.9451,670.2678,0.8195549
+Figure 6,26,Macro-F1,w/o Cross-Modal Int.,1,779,271.4753,676.3523,0.8137208
+Figure 6,26,Macro-F1,w/o Cross-Modal Int.,2,780,270.0093,684.9838,0.8054446
+Figure 6,26,Macro-F1,w/o Cross-Modal Int.,3,781,271.1447,691.7723,0.7989355
+Figure 6,26,Macro-F1,w/o Cross-Modal Int.,4,782,270.0979,672.8962,0.8170346
+Figure 6,26,Macro-F1,w/o Cross-Modal Int.,5,783,270.4672,682.9064,0.8074365
+Figure 6,26,Macro-F1,w/o Cross-Modal Int.,6,784,270.1129,689.8513,0.8007774
+Figure 6,26,Macro-F1,w/o Cross-Modal Int.,7,785,271.0864,681.7615,0.8085342
+Figure 6,26,Macro-F1,w/o Cross-Modal Int.,8,786,271.2345,686.2980,0.8041845
+Figure 6,26,Macro-F1,w/o Cross-Modal Int.,9,787,270.2112,657.4226,0.8318713
+Figure 6,26,Macro-F1,w/o Cross-Modal Int.,10,788,270.6930,665.8234,0.8238163
+Figure 6,26,Macro-F1,w/o Cross-Modal Int.,11,789,270.8225,675.1014,0.8149202
+Figure 6,26,Macro-F1,w/o Cross-Modal Int.,12,790,270.6665,659.5836,0.8297993
+Figure 6,26,Macro-F1,w/o Cross-Modal Int.,13,791,270.2229,674.2114,0.8157736
+Figure 6,26,Macro-F1,w/o Cross-Modal Int.,14,792,270.7558,684.0009,0.8063870
+Figure 6,26,Macro-F1,w/o Cross-Modal Int.,15,793,271.3500,659.1332,0.8302311
+Figure 6,26,Macro-F1,w/o Cross-Modal Int.,16,794,270.1335,669.3979,0.8203890
+Figure 6,26,Macro-F1,w/o Cross-Modal Int.,17,795,270.1499,685.8361,0.8046274
+Figure 6,26,Macro-F1,w/o Cross-Modal Int.,18,796,270.6410,677.0034,0.8130965
+Figure 6,26,Macro-F1,w/o Cross-Modal Int.,19,797,271.6908,684.1504,0.8062437
+Figure 6,26,Macro-F1,w/o Cross-Modal Int.,20,798,271.2023,689.4399,0.8011719
+Figure 6,26,Macro-F1,w/o Cross-Modal Int.,21,799,271.2203,665.3589,0.8242617
+Figure 6,26,Macro-F1,w/o Cross-Modal Int.,22,800,270.6538,655.1045,0.8340940
+Figure 6,26,Macro-F1,w/o Cross-Modal Int.,23,801,271.0683,689.6044,0.8010142
+Figure 6,26,Macro-F1,w/o Cross-Modal Int.,24,802,270.0246,669.1470,0.8206296
+Figure 6,26,Macro-F1,w/o Cross-Modal Int.,25,803,271.1442,681.8041,0.8084934
+Figure 6,26,Macro-F1,w/o Cross-Modal Int.,26,804,271.6400,680.0987,0.8101286
+Figure 6,26,Macro-F1,w/o Cross-Modal Int.,27,805,271.1021,681.1966,0.8090759
+Figure 6,26,Macro-F1,w/o Cross-Modal Int.,28,806,271.5692,684.0292,0.8063599
+Figure 6,26,Macro-F1,w/o Cross-Modal Int.,29,807,271.3014,674.5123,0.8154851
+Figure 6,26,Macro-F1,w/o Cross-Modal Int.,30,808,270.2221,683.6846,0.8066904
+Figure 6,26,Macro-F1,w/o Multitask Learning,1,809,276.3902,688.4977,0.8020754
+Figure 6,26,Macro-F1,w/o Multitask Learning,2,810,274.8949,654.8944,0.8342955
+Figure 6,26,Macro-F1,w/o Multitask Learning,3,811,275.7311,672.4944,0.8174199
+Figure 6,26,Macro-F1,w/o Multitask Learning,4,812,275.0303,675.2986,0.8147312
+Figure 6,26,Macro-F1,w/o Multitask Learning,5,813,274.7970,681.4020,0.8088789
+Figure 6,26,Macro-F1,w/o Multitask Learning,6,814,275.5309,688.1055,0.8024514
+Figure 6,26,Macro-F1,w/o Multitask Learning,7,815,275.3038,662.2614,0.8272317
+Figure 6,26,Macro-F1,w/o Multitask Learning,8,816,275.6453,670.0818,0.8197332
+Figure 6,26,Macro-F1,w/o Multitask Learning,9,817,275.8084,684.2999,0.8061004
+Figure 6,26,Macro-F1,w/o Multitask Learning,10,818,274.8543,684.3533,0.8060492
+Figure 6,26,Macro-F1,w/o Multitask Learning,11,819,274.9961,674.3485,0.8156421
+Figure 6,26,Macro-F1,w/o Multitask Learning,12,820,275.7752,653.4398,0.8356902
+Figure 6,26,Macro-F1,w/o Multitask Learning,13,821,275.3898,673.5538,0.8164041
+Figure 6,26,Macro-F1,w/o Multitask Learning,14,822,276.0802,686.5232,0.8039686
+Figure 6,26,Macro-F1,w/o Multitask Learning,15,823,275.9427,673.4094,0.8165426
+Figure 6,26,Macro-F1,w/o Multitask Learning,16,824,276.2885,673.6908,0.8162728
+Figure 6,26,Macro-F1,w/o Multitask Learning,17,825,276.0146,698.9731,0.7920311
+Figure 6,26,Macro-F1,w/o Multitask Learning,18,826,275.5450,671.4128,0.8184570
+Figure 6,26,Macro-F1,w/o Multitask Learning,19,827,275.9797,673.2550,0.8166906
+Figure 6,26,Macro-F1,w/o Multitask Learning,20,828,275.2686,663.5856,0.8259621
+Figure 6,26,Macro-F1,w/o Multitask Learning,21,829,275.3239,651.5632,0.8374895
+Figure 6,26,Macro-F1,w/o Multitask Learning,22,830,276.1872,659.0972,0.8302657
+Figure 6,26,Macro-F1,w/o Multitask Learning,23,831,275.5745,673.6508,0.8163111
+Figure 6,26,Macro-F1,w/o Multitask Learning,24,832,276.2040,682.3868,0.8079347
+Figure 6,26,Macro-F1,w/o Multitask Learning,25,833,276.2470,644.0082,0.8447336
+Figure 6,26,Macro-F1,w/o Multitask Learning,26,834,276.3099,670.2289,0.8195921
+Figure 6,26,Macro-F1,w/o Multitask Learning,27,835,276.4156,670.7013,0.8191392
+Figure 6,26,Macro-F1,w/o Multitask Learning,28,836,275.5469,671.0981,0.8187587
+Figure 6,26,Macro-F1,w/o Multitask Learning,29,837,275.3464,668.7806,0.8209808
+Figure 6,26,Macro-F1,w/o Multitask Learning,30,838,275.8174,672.3521,0.8175564
+Figure 6,26,Macro-F1,w/o Theory Consist.,1,839,280.2095,655.6205,0.8335993
+Figure 6,26,Macro-F1,w/o Theory Consist.,2,840,280.6207,669.8224,0.8199819
+Figure 6,26,Macro-F1,w/o Theory Consist.,3,841,280.8076,653.7198,0.8354218
+Figure 6,26,Macro-F1,w/o Theory Consist.,4,842,280.7769,651.5573,0.8374952
+Figure 6,26,Macro-F1,w/o Theory Consist.,5,843,280.2155,652.0341,0.8370380
+Figure 6,26,Macro-F1,w/o Theory Consist.,6,844,279.8441,647.1439,0.8417270
+Figure 6,26,Macro-F1,w/o Theory Consist.,7,845,280.3156,649.4610,0.8395052
+Figure 6,26,Macro-F1,w/o Theory Consist.,8,846,279.8006,652.9785,0.8361326
+Figure 6,26,Macro-F1,w/o Theory Consist.,9,847,281.1376,657.9471,0.8313685
+Figure 6,26,Macro-F1,w/o Theory Consist.,10,848,280.1642,672.8788,0.8170513
+Figure 6,26,Macro-F1,w/o Theory Consist.,11,849,279.8218,653.2559,0.8358665
+Figure 6,26,Macro-F1,w/o Theory Consist.,12,850,279.5911,655.3391,0.8338691
+Figure 6,26,Macro-F1,w/o Theory Consist.,13,851,280.7007,654.7393,0.8344442
+Figure 6,26,Macro-F1,w/o Theory Consist.,14,852,280.6847,669.2725,0.8205092
+Figure 6,26,Macro-F1,w/o Theory Consist.,15,853,280.1548,667.4356,0.8222705
+Figure 6,26,Macro-F1,w/o Theory Consist.,16,854,279.6738,647.4032,0.8414783
+Figure 6,26,Macro-F1,w/o Theory Consist.,17,855,280.2782,657.6597,0.8316440
+Figure 6,26,Macro-F1,w/o Theory Consist.,18,856,280.1022,650.8917,0.8381335
+Figure 6,26,Macro-F1,w/o Theory Consist.,19,857,280.7567,657.0226,0.8322548
+Figure 6,26,Macro-F1,w/o Theory Consist.,20,858,280.6291,657.0092,0.8322678
+Figure 6,26,Macro-F1,w/o Theory Consist.,21,859,280.1977,648.4814,0.8404445
+Figure 6,26,Macro-F1,w/o Theory Consist.,22,860,279.9353,662.1322,0.8273556
+Figure 6,26,Macro-F1,w/o Theory Consist.,23,861,281.3127,656.3862,0.8328651
+Figure 6,26,Macro-F1,w/o Theory Consist.,24,862,280.3576,661.6275,0.8278395
+Figure 6,26,Macro-F1,w/o Theory Consist.,25,863,280.7766,661.3668,0.8280895
+Figure 6,26,Macro-F1,w/o Theory Consist.,26,864,279.7969,660.1904,0.8292175
+Figure 6,26,Macro-F1,w/o Theory Consist.,27,865,280.4141,655.2034,0.8339992
+Figure 6,26,Macro-F1,w/o Theory Consist.,28,866,279.5948,661.7822,0.8276912
+Figure 6,26,Macro-F1,w/o Theory Consist.,29,867,280.4496,645.5015,0.8433018
+Figure 6,26,Macro-F1,w/o Theory Consist.,30,868,281.2698,665.6855,0.8239485
+Figure 6,26,Macro-F1,w/o Quality Cue,1,869,285.0024,670.8431,0.8190032
+Figure 6,26,Macro-F1,w/o Quality Cue,2,870,284.3850,647.9747,0.8409304
+Figure 6,26,Macro-F1,w/o Quality Cue,3,871,284.3706,679.2234,0.8109678
+Figure 6,26,Macro-F1,w/o Quality Cue,4,872,285.0092,686.2706,0.8042107
+Figure 6,26,Macro-F1,w/o Quality Cue,5,873,284.6015,661.5017,0.8279601
+Figure 6,26,Macro-F1,w/o Quality Cue,6,874,284.3570,670.3443,0.8194815
+Figure 6,26,Macro-F1,w/o Quality Cue,7,875,285.6678,675.2175,0.8148089
+Figure 6,26,Macro-F1,w/o Quality Cue,8,876,285.1354,658.9829,0.8303753
+Figure 6,26,Macro-F1,w/o Quality Cue,9,877,284.8326,663.3434,0.8261943
+Figure 6,26,Macro-F1,w/o Quality Cue,10,878,285.9252,670.9265,0.8189233
+Figure 6,26,Macro-F1,w/o Quality Cue,11,879,284.5230,677.6492,0.8124773
+Figure 6,26,Macro-F1,w/o Quality Cue,12,880,286.0251,657.4426,0.8318522
+Figure 6,26,Macro-F1,w/o Quality Cue,13,881,284.8769,659.5287,0.8298519
+Figure 6,26,Macro-F1,w/o Quality Cue,14,882,285.9043,666.5627,0.8231075
+Figure 6,26,Macro-F1,w/o Quality Cue,15,883,285.3937,648.2986,0.8406198
+Figure 6,26,Macro-F1,w/o Quality Cue,16,884,285.7939,675.6760,0.8143693
+Figure 6,26,Macro-F1,w/o Quality Cue,17,885,286.0753,679.9509,0.8102704
+Figure 6,26,Macro-F1,w/o Quality Cue,18,886,284.8311,672.1262,0.8177729
+Figure 6,26,Macro-F1,w/o Quality Cue,19,887,286.0344,666.0596,0.8235898
+Figure 6,26,Macro-F1,w/o Quality Cue,20,888,285.0119,663.3477,0.8261902
+Figure 6,26,Macro-F1,w/o Quality Cue,21,889,285.0048,667.8961,0.8218290
+Figure 6,26,Macro-F1,w/o Quality Cue,22,890,284.9241,662.3272,0.8271686
+Figure 6,26,Macro-F1,w/o Quality Cue,23,891,285.2837,677.3791,0.8127363
+Figure 6,26,Macro-F1,w/o Quality Cue,24,892,284.5910,652.0800,0.8369940
+Figure 6,26,Macro-F1,w/o Quality Cue,25,893,285.3057,666.4028,0.8232608
+Figure 6,26,Macro-F1,w/o Quality Cue,26,894,285.2842,655.1443,0.8340558
+Figure 6,26,Macro-F1,w/o Quality Cue,27,895,285.6780,662.4147,0.8270847
+Figure 6,26,Macro-F1,w/o Quality Cue,28,896,285.8063,661.3444,0.8281110
+Figure 6,26,Macro-F1,w/o Quality Cue,29,897,285.1031,660.2836,0.8291281
+Figure 6,26,Macro-F1,w/o Quality Cue,30,898,284.8560,661.4293,0.8280296
+Figure 6,26,Macro-F1,w/o Teacher Feedback,1,899,289.5487,652.8969,0.8362108
+Figure 6,26,Macro-F1,w/o Teacher Feedback,2,900,289.4330,652.9020,0.8362059
+Figure 6,26,Macro-F1,w/o Teacher Feedback,3,901,289.1880,652.6715,0.8364269
+Figure 6,26,Macro-F1,w/o Teacher Feedback,4,902,289.6974,632.6608,0.8556140
+Figure 6,26,Macro-F1,w/o Teacher Feedback,5,903,289.5682,646.8013,0.8420554
+Figure 6,26,Macro-F1,w/o Teacher Feedback,6,904,290.8134,646.4000,0.8424403
+Figure 6,26,Macro-F1,w/o Teacher Feedback,7,905,290.0824,641.3919,0.8472422
+Figure 6,26,Macro-F1,w/o Teacher Feedback,8,906,289.7060,647.9957,0.8409103
+Figure 6,26,Macro-F1,w/o Teacher Feedback,9,907,290.1231,652.1493,0.8369276
+Figure 6,26,Macro-F1,w/o Teacher Feedback,10,908,289.3338,651.6262,0.8374291
+Figure 6,26,Macro-F1,w/o Teacher Feedback,11,909,289.8791,650.5854,0.8384271
+Figure 6,26,Macro-F1,w/o Teacher Feedback,12,910,290.2050,650.2985,0.8387022
+Figure 6,26,Macro-F1,w/o Teacher Feedback,13,911,289.9593,643.9171,0.8448210
+Figure 6,26,Macro-F1,w/o Teacher Feedback,14,912,289.8035,649.5546,0.8394155
+Figure 6,26,Macro-F1,w/o Teacher Feedback,15,913,290.8625,643.8752,0.8448611
+Figure 6,26,Macro-F1,w/o Teacher Feedback,16,914,290.6594,650.6614,0.8383542
+Figure 6,26,Macro-F1,w/o Teacher Feedback,17,915,290.1999,649.3319,0.8396290
+Figure 6,26,Macro-F1,w/o Teacher Feedback,18,916,290.1033,666.6599,0.8230143
+Figure 6,26,Macro-F1,w/o Teacher Feedback,19,917,290.1950,642.3427,0.8463305
+Figure 6,26,Macro-F1,w/o Teacher Feedback,20,918,289.4449,647.0971,0.8417718
+Figure 6,26,Macro-F1,w/o Teacher Feedback,21,919,289.7916,641.6612,0.8469840
+Figure 6,26,Macro-F1,w/o Teacher Feedback,22,920,289.1555,674.1527,0.8158299
+Figure 6,26,Macro-F1,w/o Teacher Feedback,23,921,289.9355,632.5638,0.8557069
+Figure 6,26,Macro-F1,w/o Teacher Feedback,24,922,290.0562,651.1527,0.8378832
+Figure 6,26,Macro-F1,w/o Teacher Feedback,25,923,289.4922,640.7420,0.8478654
+Figure 6,26,Macro-F1,w/o Teacher Feedback,26,924,290.8091,658.6644,0.8306806
+Figure 6,26,Macro-F1,w/o Teacher Feedback,27,925,290.7115,644.8754,0.8439021
+Figure 6,26,Macro-F1,w/o Teacher Feedback,28,926,290.3765,658.7772,0.8305725
+Figure 6,26,Macro-F1,w/o Teacher Feedback,29,927,290.0389,655.1924,0.8340097
+Figure 6,26,Macro-F1,w/o Teacher Feedback,30,928,290.6409,634.0185,0.8543121
+Figure 6,26,Macro-F1,Text + Behavior Only,1,929,294.0881,663.5641,0.8259826
+Figure 6,26,Macro-F1,Text + Behavior Only,2,930,295.2683,671.1888,0.8186718
+Figure 6,26,Macro-F1,Text + Behavior Only,3,931,294.0777,659.1600,0.8302055
+Figure 6,26,Macro-F1,Text + Behavior Only,4,932,295.2750,634.1172,0.8542174
+Figure 6,26,Macro-F1,Text + Behavior Only,5,933,294.3477,665.8749,0.8237670
+Figure 6,26,Macro-F1,Text + Behavior Only,6,934,295.4232,642.9460,0.8457521
+Figure 6,26,Macro-F1,Text + Behavior Only,7,935,295.5430,642.5838,0.8460994
+Figure 6,26,Macro-F1,Text + Behavior Only,8,936,294.1206,663.5275,0.8260178
+Figure 6,26,Macro-F1,Text + Behavior Only,9,937,294.6820,652.9906,0.8361209
+Figure 6,26,Macro-F1,Text + Behavior Only,10,938,295.6091,643.0466,0.8456557
+Figure 6,26,Macro-F1,Text + Behavior Only,11,939,294.7191,661.8899,0.8275879
+Figure 6,26,Macro-F1,Text + Behavior Only,12,940,295.3990,660.2421,0.8291679
+Figure 6,26,Macro-F1,Text + Behavior Only,13,941,294.9075,663.7911,0.8257650
+Figure 6,26,Macro-F1,Text + Behavior Only,14,942,294.5258,667.8561,0.8218673
+Figure 6,26,Macro-F1,Text + Behavior Only,15,943,294.3656,664.4256,0.8251566
+Figure 6,26,Macro-F1,Text + Behavior Only,16,944,294.2180,669.8196,0.8199846
+Figure 6,26,Macro-F1,Text + Behavior Only,17,945,295.2170,658.0114,0.8313068
+Figure 6,26,Macro-F1,Text + Behavior Only,18,946,294.5458,665.5585,0.8240703
+Figure 6,26,Macro-F1,Text + Behavior Only,19,947,294.7690,656.1369,0.8331041
+Figure 6,26,Macro-F1,Text + Behavior Only,20,948,294.7350,672.9355,0.8169970
+Figure 6,26,Macro-F1,Text + Behavior Only,21,949,294.8870,655.2255,0.8339780
+Figure 6,26,Macro-F1,Text + Behavior Only,22,950,295.4026,650.5075,0.8385018
+Figure 6,26,Macro-F1,Text + Behavior Only,23,951,295.6086,677.0452,0.8130564
+Figure 6,26,Macro-F1,Text + Behavior Only,24,952,294.5835,654.8203,0.8343665
+Figure 6,26,Macro-F1,Text + Behavior Only,25,953,295.3346,646.8080,0.8420491
+Figure 6,26,Macro-F1,Text + Behavior Only,26,954,295.2219,669.6854,0.8201133
+Figure 6,26,Macro-F1,Text + Behavior Only,27,955,294.8803,642.6320,0.8460532
+Figure 6,26,Macro-F1,Text + Behavior Only,28,956,295.5645,654.3983,0.8347712
+Figure 6,26,Macro-F1,Text + Behavior Only,29,957,294.2131,664.9488,0.8246549
+Figure 6,26,Macro-F1,Text + Behavior Only,30,958,294.0499,658.8548,0.8304981
+Figure 6,26,Macro-F1,Full MLBS-Net,1,959,300.1515,628.3519,0.8597455
+Figure 6,26,Macro-F1,Full MLBS-Net,2,960,299.4095,636.8630,0.8515847
+Figure 6,26,Macro-F1,Full MLBS-Net,3,961,300.1389,617.5516,0.8701012
+Figure 6,26,Macro-F1,Full MLBS-Net,4,962,300.2214,637.7231,0.8507600
+Figure 6,26,Macro-F1,Full MLBS-Net,5,963,298.7358,627.8834,0.8601947
+Figure 6,26,Macro-F1,Full MLBS-Net,6,964,300.2042,631.1161,0.8570951
+Figure 6,26,Macro-F1,Full MLBS-Net,7,965,299.4259,623.7977,0.8641122
+Figure 6,26,Macro-F1,Full MLBS-Net,8,966,299.5370,621.9013,0.8659306
+Figure 6,26,Macro-F1,Full MLBS-Net,9,967,299.7448,633.0674,0.8552240
+Figure 6,26,Macro-F1,Full MLBS-Net,10,968,300.2810,638.8014,0.8497261
+Figure 6,26,Macro-F1,Full MLBS-Net,11,969,298.6582,629.9431,0.8582198
+Figure 6,26,Macro-F1,Full MLBS-Net,12,970,299.4769,638.2487,0.8502560
+Figure 6,26,Macro-F1,Full MLBS-Net,13,971,299.8541,618.6024,0.8690937
+Figure 6,26,Macro-F1,Full MLBS-Net,14,972,299.9167,632.3043,0.8559557
+Figure 6,26,Macro-F1,Full MLBS-Net,15,973,299.8627,635.9681,0.8524427
+Figure 6,26,Macro-F1,Full MLBS-Net,16,974,298.8645,631.9529,0.8562927
+Figure 6,26,Macro-F1,Full MLBS-Net,17,975,299.1595,643.1358,0.8455701
+Figure 6,26,Macro-F1,Full MLBS-Net,18,976,299.2657,640.3943,0.8481987
+Figure 6,26,Macro-F1,Full MLBS-Net,19,977,300.0629,624.5375,0.8634029
+Figure 6,26,Macro-F1,Full MLBS-Net,20,978,299.1227,638.0967,0.8504017
+Figure 6,26,Macro-F1,Full MLBS-Net,21,979,299.0009,640.9440,0.8476716
+Figure 6,26,Macro-F1,Full MLBS-Net,22,980,300.3365,629.3832,0.8587566
+Figure 6,26,Macro-F1,Full MLBS-Net,23,981,298.6399,624.6448,0.8633000
+Figure 6,26,Macro-F1,Full MLBS-Net,24,982,300.4088,628.0524,0.8600327
+Figure 6,26,Macro-F1,Full MLBS-Net,25,983,299.8347,626.0294,0.8619724
+Figure 6,26,Macro-F1,Full MLBS-Net,26,984,300.1059,638.8260,0.8497025
+Figure 6,26,Macro-F1,Full MLBS-Net,27,985,299.1511,643.6810,0.8450474
+Figure 6,26,Macro-F1,Full MLBS-Net,28,986,298.6497,622.3406,0.8655094
+Figure 6,26,Macro-F1,Full MLBS-Net,29,987,299.9439,635.6568,0.8527413
+Figure 6,26,Macro-F1,Full MLBS-Net,30,988,300.1161,635.1323,0.8532442
+Figure 6,26,AUC,w/o Textual Encoding,1,989,316.6421,635.7130,0.8526874
+Figure 6,26,AUC,w/o Textual Encoding,2,990,315.5732,632.9579,0.8553291
+Figure 6,26,AUC,w/o Textual Encoding,3,991,316.6652,641.5997,0.8470430
+Figure 6,26,AUC,w/o Textual Encoding,4,992,316.6929,642.4432,0.8462342
+Figure 6,26,AUC,w/o Textual Encoding,5,993,316.4955,623.5886,0.8643127
+Figure 6,26,AUC,w/o Textual Encoding,6,994,316.6879,618.4850,0.8692062
+Figure 6,26,AUC,w/o Textual Encoding,7,995,316.8307,631.8911,0.8563519
+Figure 6,26,AUC,w/o Textual Encoding,8,996,316.4151,621.7957,0.8660318
+Figure 6,26,AUC,w/o Textual Encoding,9,997,315.4761,627.8208,0.8602547
+Figure 6,26,AUC,w/o Textual Encoding,10,998,316.1898,637.2706,0.8511939
+Figure 6,26,AUC,w/o Textual Encoding,11,999,315.4565,627.8231,0.8602525
+Figure 6,26,AUC,w/o Textual Encoding,12,1000,316.0466,616.7787,0.8708423
+Figure 6,26,AUC,w/o Textual Encoding,13,1001,316.0458,631.5515,0.8566776
+Figure 6,26,AUC,w/o Textual Encoding,14,1002,315.4357,616.5289,0.8710818
+Figure 6,26,AUC,w/o Textual Encoding,15,1003,315.9415,655.8051,0.8334223
+Figure 6,26,AUC,w/o Textual Encoding,16,1004,315.5162,623.5005,0.8643971
+Figure 6,26,AUC,w/o Textual Encoding,17,1005,316.7632,630.3981,0.8577835
+Figure 6,26,AUC,w/o Textual Encoding,18,1006,317.0127,634.0218,0.8543090
+Figure 6,26,AUC,w/o Textual Encoding,19,1007,315.4470,630.3539,0.8578259
+Figure 6,26,AUC,w/o Textual Encoding,20,1008,317.0260,649.8712,0.8391119
+Figure 6,26,AUC,w/o Textual Encoding,21,1009,316.2523,633.2771,0.8550230
+Figure 6,26,AUC,w/o Textual Encoding,22,1010,315.8535,627.8632,0.8602140
+Figure 6,26,AUC,w/o Textual Encoding,23,1011,315.4551,617.3432,0.8703010
+Figure 6,26,AUC,w/o Textual Encoding,24,1012,316.2131,636.0799,0.8523356
+Figure 6,26,AUC,w/o Textual Encoding,25,1013,316.7387,638.8040,0.8497236
+Figure 6,26,AUC,w/o Textual Encoding,26,1014,316.5824,635.9249,0.8524842
+Figure 6,26,AUC,w/o Textual Encoding,27,1015,315.4075,622.6229,0.8652386
+Figure 6,26,AUC,w/o Textual Encoding,28,1016,315.4481,628.1295,0.8599588
+Figure 6,26,AUC,w/o Textual Encoding,29,1017,316.0382,636.1877,0.8522322
+Figure 6,26,AUC,w/o Textual Encoding,30,1018,315.8458,626.3975,0.8616194
+Figure 6,26,AUC,w/o Behavior Modeling,1,1019,320.5029,644.0339,0.8447089
+Figure 6,26,AUC,w/o Behavior Modeling,2,1020,320.5898,638.1448,0.8503557
+Figure 6,26,AUC,w/o Behavior Modeling,3,1021,321.5244,640.0383,0.8485401
+Figure 6,26,AUC,w/o Behavior Modeling,4,1022,321.7493,643.1943,0.8455140
+Figure 6,26,AUC,w/o Behavior Modeling,5,1023,320.8118,653.2759,0.8358474
+Figure 6,26,AUC,w/o Behavior Modeling,6,1024,321.7079,642.0723,0.8465898
+Figure 6,26,AUC,w/o Behavior Modeling,7,1025,320.6623,658.0479,0.8312718
+Figure 6,26,AUC,w/o Behavior Modeling,8,1026,320.9394,652.4577,0.8366319
+Figure 6,26,AUC,w/o Behavior Modeling,9,1027,320.4915,655.0499,0.8341464
+Figure 6,26,AUC,w/o Behavior Modeling,10,1028,321.2328,649.1340,0.8398188
+Figure 6,26,AUC,w/o Behavior Modeling,11,1029,321.8383,625.8477,0.8621466
+Figure 6,26,AUC,w/o Behavior Modeling,12,1030,321.1667,669.4621,0.8203274
+Figure 6,26,AUC,w/o Behavior Modeling,13,1031,320.7272,642.8307,0.8458626
+Figure 6,26,AUC,w/o Behavior Modeling,14,1032,321.2459,666.8074,0.8228729
+Figure 6,26,AUC,w/o Behavior Modeling,15,1033,320.3071,654.9098,0.8342807
+Figure 6,26,AUC,w/o Behavior Modeling,16,1034,321.6767,638.6309,0.8498895
+Figure 6,26,AUC,w/o Behavior Modeling,17,1035,320.9871,649.3175,0.8396428
+Figure 6,26,AUC,w/o Behavior Modeling,18,1036,320.8910,661.2280,0.8282226
+Figure 6,26,AUC,w/o Behavior Modeling,19,1037,321.1351,657.4480,0.8318470
+Figure 6,26,AUC,w/o Behavior Modeling,20,1038,321.2047,642.9002,0.8457960
+Figure 6,26,AUC,w/o Behavior Modeling,21,1039,320.2156,657.6051,0.8316964
+Figure 6,26,AUC,w/o Behavior Modeling,22,1040,321.3082,647.7304,0.8411646
+Figure 6,26,AUC,w/o Behavior Modeling,23,1041,320.5200,649.5126,0.8394557
+Figure 6,26,AUC,w/o Behavior Modeling,24,1042,321.3643,656.7836,0.8324840
+Figure 6,26,AUC,w/o Behavior Modeling,25,1043,321.5585,627.6281,0.8604395
+Figure 6,26,AUC,w/o Behavior Modeling,26,1044,321.5252,643.3766,0.8453392
+Figure 6,26,AUC,w/o Behavior Modeling,27,1045,321.0755,671.1087,0.8187486
+Figure 6,26,AUC,w/o Behavior Modeling,28,1046,321.0176,648.0433,0.8408646
+Figure 6,26,AUC,w/o Behavior Modeling,29,1047,320.3428,656.8899,0.8323821
+Figure 6,26,AUC,w/o Behavior Modeling,30,1048,321.4740,641.0977,0.8475243
+Figure 6,26,AUC,w/o Reliability Est.,1,1049,325.3423,622.1688,0.8656741
+Figure 6,26,AUC,w/o Reliability Est.,2,1050,325.7452,612.6567,0.8747947
+Figure 6,26,AUC,w/o Reliability Est.,3,1051,325.3653,628.0644,0.8600211
+Figure 6,26,AUC,w/o Reliability Est.,4,1052,325.0962,623.2729,0.8646154
+Figure 6,26,AUC,w/o Reliability Est.,5,1053,325.9829,620.5656,0.8672113
+Figure 6,26,AUC,w/o Reliability Est.,6,1054,324.9540,630.8096,0.8573890
+Figure 6,26,AUC,w/o Reliability Est.,7,1055,326.1959,624.9402,0.8630168
+Figure 6,26,AUC,w/o Reliability Est.,8,1056,325.4249,626.9254,0.8611132
+Figure 6,26,AUC,w/o Reliability Est.,9,1057,324.8571,626.1268,0.8618790
+Figure 6,26,AUC,w/o Reliability Est.,10,1058,325.7711,634.2993,0.8540429
+Figure 6,26,AUC,w/o Reliability Est.,11,1059,324.9407,626.8135,0.8612205
+Figure 6,26,AUC,w/o Reliability Est.,12,1060,325.3508,622.3692,0.8654819
+Figure 6,26,AUC,w/o Reliability Est.,13,1061,326.1214,613.4227,0.8740602
+Figure 6,26,AUC,w/o Reliability Est.,14,1062,324.9690,618.0396,0.8696334
+Figure 6,26,AUC,w/o Reliability Est.,15,1063,326.3581,606.8331,0.8803786
+Figure 6,26,AUC,w/o Reliability Est.,16,1064,324.8637,634.2462,0.8540938
+Figure 6,26,AUC,w/o Reliability Est.,17,1065,325.2983,618.8557,0.8688508
+Figure 6,26,AUC,w/o Reliability Est.,18,1066,326.1820,625.3227,0.8626500
+Figure 6,26,AUC,w/o Reliability Est.,19,1067,325.4225,606.4893,0.8807082
+Figure 6,26,AUC,w/o Reliability Est.,20,1068,325.0391,634.6306,0.8537253
+Figure 6,26,AUC,w/o Reliability Est.,21,1069,325.5012,634.9255,0.8534424
+Figure 6,26,AUC,w/o Reliability Est.,22,1070,325.3405,632.6697,0.8556054
+Figure 6,26,AUC,w/o Reliability Est.,23,1071,326.3641,646.9792,0.8418848
+Figure 6,26,AUC,w/o Reliability Est.,24,1072,325.4173,631.9785,0.8562681
+Figure 6,26,AUC,w/o Reliability Est.,25,1073,326.2679,634.1691,0.8541677
+Figure 6,26,AUC,w/o Reliability Est.,26,1074,326.4521,625.6320,0.8623535
+Figure 6,26,AUC,w/o Reliability Est.,27,1075,325.6328,623.8358,0.8640757
+Figure 6,26,AUC,w/o Reliability Est.,28,1076,326.4844,609.4332,0.8778854
+Figure 6,26,AUC,w/o Reliability Est.,29,1077,325.5317,618.1226,0.8695537
+Figure 6,26,AUC,w/o Reliability Est.,30,1078,326.5812,632.4587,0.8558077
+Figure 6,26,AUC,w/o Cross-Modal Int.,1,1079,329.7861,636.7380,0.8517046
+Figure 6,26,AUC,w/o Cross-Modal Int.,2,1080,330.8552,640.0826,0.8484976
+Figure 6,26,AUC,w/o Cross-Modal Int.,3,1081,330.5096,642.0507,0.8466106
+Figure 6,26,AUC,w/o Cross-Modal Int.,4,1082,330.3198,649.0239,0.8399244
+Figure 6,26,AUC,w/o Cross-Modal Int.,5,1083,330.7581,645.5739,0.8432323
+Figure 6,26,AUC,w/o Cross-Modal Int.,6,1084,330.8853,631.6804,0.8565540
+Figure 6,26,AUC,w/o Cross-Modal Int.,7,1085,329.6342,634.3344,0.8540092
+Figure 6,26,AUC,w/o Cross-Modal Int.,8,1086,329.9250,649.7538,0.8392245
+Figure 6,26,AUC,w/o Cross-Modal Int.,9,1087,330.9018,638.5226,0.8499934
+Figure 6,26,AUC,w/o Cross-Modal Int.,10,1088,330.8183,631.7222,0.8565139
+Figure 6,26,AUC,w/o Cross-Modal Int.,11,1089,331.3543,656.9693,0.8323060
+Figure 6,26,AUC,w/o Cross-Modal Int.,12,1090,330.9876,633.8917,0.8544337
+Figure 6,26,AUC,w/o Cross-Modal Int.,13,1091,331.3270,646.4692,0.8423739
+Figure 6,26,AUC,w/o Cross-Modal Int.,14,1092,330.8830,633.6076,0.8547061
+Figure 6,26,AUC,w/o Cross-Modal Int.,15,1093,330.1595,647.5188,0.8413675
+Figure 6,26,AUC,w/o Cross-Modal Int.,16,1094,329.8148,658.3822,0.8309512
+Figure 6,26,AUC,w/o Cross-Modal Int.,17,1095,331.0247,656.5327,0.8327247
+Figure 6,26,AUC,w/o Cross-Modal Int.,18,1096,330.7785,639.0571,0.8494809
+Figure 6,26,AUC,w/o Cross-Modal Int.,19,1097,329.7126,636.8499,0.8515973
+Figure 6,26,AUC,w/o Cross-Modal Int.,20,1098,330.2704,648.9899,0.8399569
+Figure 6,26,AUC,w/o Cross-Modal Int.,21,1099,331.3377,632.8985,0.8553860
+Figure 6,26,AUC,w/o Cross-Modal Int.,22,1100,330.5214,656.8870,0.8323849
+Figure 6,26,AUC,w/o Cross-Modal Int.,23,1101,330.4004,640.2477,0.8483393
+Figure 6,26,AUC,w/o Cross-Modal Int.,24,1102,330.4450,652.1886,0.8368899
+Figure 6,26,AUC,w/o Cross-Modal Int.,25,1103,330.0000,646.3568,0.8424817
+Figure 6,26,AUC,w/o Cross-Modal Int.,26,1104,330.2858,639.0642,0.8494741
+Figure 6,26,AUC,w/o Cross-Modal Int.,27,1105,330.2878,648.5320,0.8403960
+Figure 6,26,AUC,w/o Cross-Modal Int.,28,1106,329.7200,643.5692,0.8451545
+Figure 6,26,AUC,w/o Cross-Modal Int.,29,1107,330.9992,629.0637,0.8590630
+Figure 6,26,AUC,w/o Cross-Modal Int.,30,1108,330.3713,645.5751,0.8432312
+Figure 6,26,AUC,w/o Multitask Learning,1,1109,335.8666,641.8145,0.8468371
+Figure 6,26,AUC,w/o Multitask Learning,2,1110,335.9170,641.5629,0.8470783
+Figure 6,26,AUC,w/o Multitask Learning,3,1111,334.7752,636.7373,0.8517052
+Figure 6,26,AUC,w/o Multitask Learning,4,1112,335.5718,641.5306,0.8471092
+Figure 6,26,AUC,w/o Multitask Learning,5,1113,335.2408,643.1209,0.8455844
+Figure 6,26,AUC,w/o Multitask Learning,6,1114,335.9703,635.4309,0.8529578
+Figure 6,26,AUC,w/o Multitask Learning,7,1115,334.7819,638.8232,0.8497052
+Figure 6,26,AUC,w/o Multitask Learning,8,1116,335.6084,622.3129,0.8655359
+Figure 6,26,AUC,w/o Multitask Learning,9,1117,335.4831,661.3128,0.8281413
+Figure 6,26,AUC,w/o Multitask Learning,10,1118,334.9242,626.1846,0.8618235
+Figure 6,26,AUC,w/o Multitask Learning,11,1119,334.6404,624.7337,0.8632147
+Figure 6,26,AUC,w/o Multitask Learning,12,1120,335.5616,655.8915,0.8333395
+Figure 6,26,AUC,w/o Multitask Learning,13,1121,335.7171,639.6465,0.8489158
+Figure 6,26,AUC,w/o Multitask Learning,14,1122,334.9606,639.9164,0.8486570
+Figure 6,26,AUC,w/o Multitask Learning,15,1123,335.5494,649.6413,0.8393324
+Figure 6,26,AUC,w/o Multitask Learning,16,1124,335.1028,643.7308,0.8449996
+Figure 6,26,AUC,w/o Multitask Learning,17,1125,335.6717,646.8542,0.8420048
+Figure 6,26,AUC,w/o Multitask Learning,18,1126,334.7523,619.9825,0.8677704
+Figure 6,26,AUC,w/o Multitask Learning,19,1127,335.9883,627.6473,0.8604211
+Figure 6,26,AUC,w/o Multitask Learning,20,1128,334.9101,624.4946,0.8634440
+Figure 6,26,AUC,w/o Multitask Learning,21,1129,335.0539,629.6560,0.8584950
+Figure 6,26,AUC,w/o Multitask Learning,22,1130,334.4999,647.0275,0.8418386
+Figure 6,26,AUC,w/o Multitask Learning,23,1131,334.5955,641.3532,0.8472793
+Figure 6,26,AUC,w/o Multitask Learning,24,1132,335.3187,631.8364,0.8564044
+Figure 6,26,AUC,w/o Multitask Learning,25,1133,334.8746,647.9012,0.8410009
+Figure 6,26,AUC,w/o Multitask Learning,26,1134,335.8904,629.7374,0.8584170
+Figure 6,26,AUC,w/o Multitask Learning,27,1135,334.4223,638.6857,0.8498371
+Figure 6,26,AUC,w/o Multitask Learning,28,1136,335.0741,639.9481,0.8486266
+Figure 6,26,AUC,w/o Multitask Learning,29,1137,334.9994,629.7566,0.8583986
+Figure 6,26,AUC,w/o Multitask Learning,30,1138,334.4306,632.2599,0.8559983
+Figure 6,26,AUC,w/o Theory Consist.,1,1139,339.3881,623.3880,0.8645051
+Figure 6,26,AUC,w/o Theory Consist.,2,1140,339.9055,625.4977,0.8624822
+Figure 6,26,AUC,w/o Theory Consist.,3,1141,340.0472,609.7561,0.8775758
+Figure 6,26,AUC,w/o Theory Consist.,4,1142,339.8888,620.1889,0.8675725
+Figure 6,26,AUC,w/o Theory Consist.,5,1143,340.1153,613.2197,0.8742548
+Figure 6,26,AUC,w/o Theory Consist.,6,1144,340.2301,634.2235,0.8541155
+Figure 6,26,AUC,w/o Theory Consist.,7,1145,339.1834,619.6007,0.8681365
+Figure 6,26,AUC,w/o Theory Consist.,8,1146,339.9957,614.4062,0.8731171
+Figure 6,26,AUC,w/o Theory Consist.,9,1147,340.8889,621.1423,0.8666583
+Figure 6,26,AUC,w/o Theory Consist.,10,1148,340.0940,612.9390,0.8745239
+Figure 6,26,AUC,w/o Theory Consist.,11,1149,340.3775,626.1447,0.8618618
+Figure 6,26,AUC,w/o Theory Consist.,12,1150,339.7234,610.0699,0.8772749
+Figure 6,26,AUC,w/o Theory Consist.,13,1151,340.5500,602.6481,0.8843913
+Figure 6,26,AUC,w/o Theory Consist.,14,1152,340.5481,624.8561,0.8630974
+Figure 6,26,AUC,w/o Theory Consist.,15,1153,340.0980,625.5458,0.8624361
+Figure 6,26,AUC,w/o Theory Consist.,16,1154,340.9113,609.7026,0.8776272
+Figure 6,26,AUC,w/o Theory Consist.,17,1155,339.3902,608.6497,0.8786367
+Figure 6,26,AUC,w/o Theory Consist.,18,1156,339.1959,626.1912,0.8618172
+Figure 6,26,AUC,w/o Theory Consist.,19,1157,340.5431,625.3346,0.8626386
+Figure 6,26,AUC,w/o Theory Consist.,20,1158,340.6093,624.1799,0.8637458
+Figure 6,26,AUC,w/o Theory Consist.,21,1159,339.3806,633.0461,0.8552445
+Figure 6,26,AUC,w/o Theory Consist.,22,1160,339.6406,629.4935,0.8586508
+Figure 6,26,AUC,w/o Theory Consist.,23,1161,339.1970,630.2068,0.8579669
+Figure 6,26,AUC,w/o Theory Consist.,24,1162,339.6902,628.2349,0.8598577
+Figure 6,26,AUC,w/o Theory Consist.,25,1163,340.5484,622.1182,0.8657226
+Figure 6,26,AUC,w/o Theory Consist.,26,1164,340.0920,619.8746,0.8678738
+Figure 6,26,AUC,w/o Theory Consist.,27,1165,339.7882,608.8923,0.8784041
+Figure 6,26,AUC,w/o Theory Consist.,28,1166,339.8305,630.1585,0.8580132
+Figure 6,26,AUC,w/o Theory Consist.,29,1167,339.1680,613.6162,0.8738746
+Figure 6,26,AUC,w/o Theory Consist.,30,1168,339.7018,623.6143,0.8642881
+Figure 6,26,AUC,w/o Quality Cue,1,1169,345.0915,624.1395,0.8637845
+Figure 6,26,AUC,w/o Quality Cue,2,1170,345.6777,617.6964,0.8699624
+Figure 6,26,AUC,w/o Quality Cue,3,1171,345.4503,628.3277,0.8597687
+Figure 6,26,AUC,w/o Quality Cue,4,1172,343.9774,623.5173,0.8643810
+Figure 6,26,AUC,w/o Quality Cue,5,1173,345.5424,631.0146,0.8571924
+Figure 6,26,AUC,w/o Quality Cue,6,1174,345.3361,616.6548,0.8709611
+Figure 6,26,AUC,w/o Quality Cue,7,1175,345.3311,636.5211,0.8519125
+Figure 6,26,AUC,w/o Quality Cue,8,1176,344.7545,613.2680,0.8742085
+Figure 6,26,AUC,w/o Quality Cue,9,1177,344.6472,630.5492,0.8576386
+Figure 6,26,AUC,w/o Quality Cue,10,1178,344.4771,643.6020,0.8451231
+Figure 6,26,AUC,w/o Quality Cue,11,1179,344.0528,628.9698,0.8591530
+Figure 6,26,AUC,w/o Quality Cue,12,1180,344.3435,636.5648,0.8518706
+Figure 6,26,AUC,w/o Quality Cue,13,1181,344.3764,622.2817,0.8655658
+Figure 6,26,AUC,w/o Quality Cue,14,1182,344.8011,636.2980,0.8521264
+Figure 6,26,AUC,w/o Quality Cue,15,1183,345.2722,634.3603,0.8539844
+Figure 6,26,AUC,w/o Quality Cue,16,1184,344.7828,647.9081,0.8409942
+Figure 6,26,AUC,w/o Quality Cue,17,1185,344.0388,634.4177,0.8539293
+Figure 6,26,AUC,w/o Quality Cue,18,1186,345.6484,652.9236,0.8361852
+Figure 6,26,AUC,w/o Quality Cue,19,1187,345.6215,645.0392,0.8437450
+Figure 6,26,AUC,w/o Quality Cue,20,1188,345.3397,623.0347,0.8648438
+Figure 6,26,AUC,w/o Quality Cue,21,1189,345.7084,622.7964,0.8650723
+Figure 6,26,AUC,w/o Quality Cue,22,1190,344.9092,626.1787,0.8618292
+Figure 6,26,AUC,w/o Quality Cue,23,1191,345.6573,639.2486,0.8492973
+Figure 6,26,AUC,w/o Quality Cue,24,1192,344.0706,630.6201,0.8575707
+Figure 6,26,AUC,w/o Quality Cue,25,1193,344.5894,630.2061,0.8579676
+Figure 6,26,AUC,w/o Quality Cue,26,1194,344.3384,641.0450,0.8475748
+Figure 6,26,AUC,w/o Quality Cue,27,1195,344.2856,616.0608,0.8715307
+Figure 6,26,AUC,w/o Quality Cue,28,1196,344.1872,621.9370,0.8658963
+Figure 6,26,AUC,w/o Quality Cue,29,1197,345.0486,632.2463,0.8560114
+Figure 6,26,AUC,w/o Quality Cue,30,1198,345.3328,629.9199,0.8582421
+Figure 6,26,AUC,w/o Teacher Feedback,1,1199,349.7392,617.1622,0.8704746
+Figure 6,26,AUC,w/o Teacher Feedback,2,1200,348.9677,613.7571,0.8737395
+Figure 6,26,AUC,w/o Teacher Feedback,3,1201,350.1556,608.3120,0.8789606
+Figure 6,26,AUC,w/o Teacher Feedback,4,1202,349.8423,611.4356,0.8759655
+Figure 6,26,AUC,w/o Teacher Feedback,5,1203,349.3991,614.3163,0.8732034
+Figure 6,26,AUC,w/o Teacher Feedback,6,1204,349.9106,612.5262,0.8749197
+Figure 6,26,AUC,w/o Teacher Feedback,7,1205,349.1697,595.5186,0.8912274
+Figure 6,26,AUC,w/o Teacher Feedback,8,1206,349.3223,616.0520,0.8715391
+Figure 6,26,AUC,w/o Teacher Feedback,9,1207,350.3459,613.8934,0.8736088
+Figure 6,26,AUC,w/o Teacher Feedback,10,1208,349.2244,606.8052,0.8804053
+Figure 6,26,AUC,w/o Teacher Feedback,11,1209,349.5454,606.3474,0.8808442
+Figure 6,26,AUC,w/o Teacher Feedback,12,1210,350.2969,605.6674,0.8814963
+Figure 6,26,AUC,w/o Teacher Feedback,13,1211,349.9707,610.2421,0.8771099
+Figure 6,26,AUC,w/o Teacher Feedback,14,1212,348.8161,625.1078,0.8628560
+Figure 6,26,AUC,w/o Teacher Feedback,15,1213,348.9683,601.9429,0.8850675
+Figure 6,26,AUC,w/o Teacher Feedback,16,1214,348.7189,625.1357,0.8628293
+Figure 6,26,AUC,w/o Teacher Feedback,17,1215,349.8333,613.0463,0.8744211
+Figure 6,26,AUC,w/o Teacher Feedback,18,1216,349.5056,621.8645,0.8659658
+Figure 6,26,AUC,w/o Teacher Feedback,19,1217,348.9450,616.1064,0.8714870
+Figure 6,26,AUC,w/o Teacher Feedback,20,1218,350.4182,612.8282,0.8746302
+Figure 6,26,AUC,w/o Teacher Feedback,21,1219,349.6522,612.8900,0.8745709
+Figure 6,26,AUC,w/o Teacher Feedback,22,1220,349.1375,612.0510,0.8753754
+Figure 6,26,AUC,w/o Teacher Feedback,23,1221,349.6002,602.1074,0.8849098
+Figure 6,26,AUC,w/o Teacher Feedback,24,1222,349.9204,611.7872,0.8756283
+Figure 6,26,AUC,w/o Teacher Feedback,25,1223,348.8412,617.6083,0.8700468
+Figure 6,26,AUC,w/o Teacher Feedback,26,1224,349.1962,607.5275,0.8797128
+Figure 6,26,AUC,w/o Teacher Feedback,27,1225,350.1482,605.6470,0.8815158
+Figure 6,26,AUC,w/o Teacher Feedback,28,1226,349.5270,625.8137,0.8621792
+Figure 6,26,AUC,w/o Teacher Feedback,29,1227,349.6825,610.5869,0.8767793
+Figure 6,26,AUC,w/o Teacher Feedback,30,1228,349.4790,609.7210,0.8776095
+Figure 6,26,AUC,Text + Behavior Only,1,1229,353.5530,614.0417,0.8734666
+Figure 6,26,AUC,Text + Behavior Only,2,1230,353.7709,618.0660,0.8696080
+Figure 6,26,AUC,Text + Behavior Only,3,1231,354.2713,614.2051,0.8733100
+Figure 6,26,AUC,Text + Behavior Only,4,1232,353.8486,626.3817,0.8616346
+Figure 6,26,AUC,Text + Behavior Only,5,1233,353.5638,617.2871,0.8703548
+Figure 6,26,AUC,Text + Behavior Only,6,1234,354.9834,630.4954,0.8576902
+Figure 6,26,AUC,Text + Behavior Only,7,1235,355.2294,619.6282,0.8681101
+Figure 6,26,AUC,Text + Behavior Only,8,1236,354.8930,626.2418,0.8617687
+Figure 6,26,AUC,Text + Behavior Only,9,1237,355.0015,624.8370,0.8631157
+Figure 6,26,AUC,Text + Behavior Only,10,1238,353.9072,608.3869,0.8788887
+Figure 6,26,AUC,Text + Behavior Only,11,1239,355.1926,609.5949,0.8777304
+Figure 6,26,AUC,Text + Behavior Only,12,1240,353.8266,613.6179,0.8738730
+Figure 6,26,AUC,Text + Behavior Only,13,1241,355.1761,627.8138,0.8602614
+Figure 6,26,AUC,Text + Behavior Only,14,1242,355.2538,621.3401,0.8664687
+Figure 6,26,AUC,Text + Behavior Only,15,1243,354.7474,608.5788,0.8787047
+Figure 6,26,AUC,Text + Behavior Only,16,1244,355.2293,617.5178,0.8701337
+Figure 6,26,AUC,Text + Behavior Only,17,1245,354.4931,599.3490,0.8875546
+Figure 6,26,AUC,Text + Behavior Only,18,1246,353.9386,615.4185,0.8721465
+Figure 6,26,AUC,Text + Behavior Only,19,1247,354.2560,617.0978,0.8705364
+Figure 6,26,AUC,Text + Behavior Only,20,1248,354.5360,621.2792,0.8665270
+Figure 6,26,AUC,Text + Behavior Only,21,1249,353.6051,617.5859,0.8700683
+Figure 6,26,AUC,Text + Behavior Only,22,1250,354.5875,619.9722,0.8677802
+Figure 6,26,AUC,Text + Behavior Only,23,1251,355.2293,612.7921,0.8746649
+Figure 6,26,AUC,Text + Behavior Only,24,1252,353.8144,610.7180,0.8766536
+Figure 6,26,AUC,Text + Behavior Only,25,1253,354.8920,625.2580,0.8627120
+Figure 6,26,AUC,Text + Behavior Only,26,1254,355.0982,629.8072,0.8583501
+Figure 6,26,AUC,Text + Behavior Only,27,1255,355.1623,634.0204,0.8543103
+Figure 6,26,AUC,Text + Behavior Only,28,1256,355.1917,614.4618,0.8730639
+Figure 6,26,AUC,Text + Behavior Only,29,1257,354.4070,627.9060,0.8601730
+Figure 6,26,AUC,Text + Behavior Only,30,1258,355.2224,636.6627,0.8517768
+Figure 6,26,AUC,Full MLBS-Net,1,1259,359.5986,587.4444,0.8989692
+Figure 6,26,AUC,Full MLBS-Net,2,1260,358.5332,592.2750,0.8943374
+Figure 6,26,AUC,Full MLBS-Net,3,1261,359.0970,592.9029,0.8937354
+Figure 6,26,AUC,Full MLBS-Net,4,1262,359.5288,582.2080,0.9039900
+Figure 6,26,AUC,Full MLBS-Net,5,1263,358.6864,599.7825,0.8871389
+Figure 6,26,AUC,Full MLBS-Net,6,1264,359.3898,589.9496,0.8965671
+Figure 6,26,AUC,Full MLBS-Net,7,1265,359.4363,595.3989,0.8913421
+Figure 6,26,AUC,Full MLBS-Net,8,1266,358.5350,594.0750,0.8926115
+Figure 6,26,AUC,Full MLBS-Net,9,1267,359.2547,586.1912,0.9001708
+Figure 6,26,AUC,Full MLBS-Net,10,1268,359.6241,592.5778,0.8940471
+Figure 6,26,AUC,Full MLBS-Net,11,1269,359.1364,592.3872,0.8942298
+Figure 6,26,AUC,Full MLBS-Net,12,1270,358.2657,589.0444,0.8974351
+Figure 6,26,AUC,Full MLBS-Net,13,1271,358.2602,598.0394,0.8888103
+Figure 6,26,AUC,Full MLBS-Net,14,1272,358.8826,601.0071,0.8859648
+Figure 6,26,AUC,Full MLBS-Net,15,1273,359.9006,602.2936,0.8847311
+Figure 6,26,AUC,Full MLBS-Net,16,1274,358.6530,608.0603,0.8792018
+Figure 6,26,AUC,Full MLBS-Net,17,1275,359.3786,582.8889,0.9033372
+Figure 6,26,AUC,Full MLBS-Net,18,1276,358.6412,602.6591,0.8843807
+Figure 6,26,AUC,Full MLBS-Net,19,1277,358.8193,597.1402,0.8896725
+Figure 6,26,AUC,Full MLBS-Net,20,1278,359.7608,597.4879,0.8893391
+Figure 6,26,AUC,Full MLBS-Net,21,1279,359.5476,593.8320,0.8928445
+Figure 6,26,AUC,Full MLBS-Net,22,1280,358.4146,590.6511,0.8958944
+Figure 6,26,AUC,Full MLBS-Net,23,1281,359.0108,590.3712,0.8961629
+Figure 6,26,AUC,Full MLBS-Net,24,1282,358.2962,599.4043,0.8875016
+Figure 6,26,AUC,Full MLBS-Net,25,1283,359.1041,596.8015,0.8899973
+Figure 6,26,AUC,Full MLBS-Net,26,1284,359.4288,593.9874,0.8926955
+Figure 6,26,AUC,Full MLBS-Net,27,1285,358.4560,597.3119,0.8895078
+Figure 6,26,AUC,Full MLBS-Net,28,1286,358.7607,585.6976,0.9006440
+Figure 6,26,AUC,Full MLBS-Net,29,1287,358.9556,592.6834,0.8939458
+Figure 6,26,AUC,Full MLBS-Net,30,1288,359.8887,591.1572,0.8954092
+Figure 6,26,PR-AUC,w/o Textual Encoding,1,1289,376.7142,659.3035,0.8300678
+Figure 6,26,PR-AUC,w/o Textual Encoding,2,1290,375.0180,649.3047,0.8396551
+Figure 6,26,PR-AUC,w/o Textual Encoding,3,1291,376.2988,668.4713,0.8212774
+Figure 6,26,PR-AUC,w/o Textual Encoding,4,1292,375.6025,664.1762,0.8253957
+Figure 6,26,PR-AUC,w/o Textual Encoding,5,1293,375.6396,664.9155,0.8246868
+Figure 6,26,PR-AUC,w/o Textual Encoding,6,1294,376.2867,677.2069,0.8129014
+Figure 6,26,PR-AUC,w/o Textual Encoding,7,1295,376.5804,657.0200,0.8322574
+Figure 6,26,PR-AUC,w/o Textual Encoding,8,1296,376.6385,657.4223,0.8318716
+Figure 6,26,PR-AUC,w/o Textual Encoding,9,1297,375.9699,660.3585,0.8290563
+Figure 6,26,PR-AUC,w/o Textual Encoding,10,1298,375.5764,663.1084,0.8264196
+Figure 6,26,PR-AUC,w/o Textual Encoding,11,1299,376.3463,676.6546,0.8134310
+Figure 6,26,PR-AUC,w/o Textual Encoding,12,1300,375.3866,665.2429,0.8243729
+Figure 6,26,PR-AUC,w/o Textual Encoding,13,1301,375.9466,664.3489,0.8252302
+Figure 6,26,PR-AUC,w/o Textual Encoding,14,1302,375.5790,669.6211,0.8201750
+Figure 6,26,PR-AUC,w/o Textual Encoding,15,1303,376.1122,662.2675,0.8272259
+Figure 6,26,PR-AUC,w/o Textual Encoding,16,1304,375.3677,655.7819,0.8334446
+Figure 6,26,PR-AUC,w/o Textual Encoding,17,1305,375.2804,638.7785,0.8497480
+Figure 6,26,PR-AUC,w/o Textual Encoding,18,1306,376.5801,658.4144,0.8309203
+Figure 6,26,PR-AUC,w/o Textual Encoding,19,1307,375.1198,657.4625,0.8318331
+Figure 6,26,PR-AUC,w/o Textual Encoding,20,1308,375.8427,661.2712,0.8281811
+Figure 6,26,PR-AUC,w/o Textual Encoding,21,1309,375.3327,682.4297,0.8078935
+Figure 6,26,PR-AUC,w/o Textual Encoding,22,1310,375.0074,660.7214,0.8287084
+Figure 6,26,PR-AUC,w/o Textual Encoding,23,1311,375.0021,659.7263,0.8296625
+Figure 6,26,PR-AUC,w/o Textual Encoding,24,1312,375.2511,632.1584,0.8560957
+Figure 6,26,PR-AUC,w/o Textual Encoding,25,1313,376.4880,662.6240,0.8268840
+Figure 6,26,PR-AUC,w/o Textual Encoding,26,1314,375.4430,656.9578,0.8323170
+Figure 6,26,PR-AUC,w/o Textual Encoding,27,1315,376.6377,660.8154,0.8286182
+Figure 6,26,PR-AUC,w/o Textual Encoding,28,1316,375.9780,673.8245,0.8161445
+Figure 6,26,PR-AUC,w/o Textual Encoding,29,1317,375.7187,647.3065,0.8415710
+Figure 6,26,PR-AUC,w/o Textual Encoding,30,1318,375.9753,651.7909,0.8372713
+Figure 6,26,PR-AUC,w/o Behavior Modeling,1,1319,380.6314,688.0655,0.8024898
+Figure 6,26,PR-AUC,w/o Behavior Modeling,2,1320,381.0644,679.5829,0.8106231
+Figure 6,26,PR-AUC,w/o Behavior Modeling,3,1321,380.2125,671.8270,0.8180598
+Figure 6,26,PR-AUC,w/o Behavior Modeling,4,1322,380.3387,667.3120,0.8223891
+Figure 6,26,PR-AUC,w/o Behavior Modeling,5,1323,381.3064,693.1689,0.7975964
+Figure 6,26,PR-AUC,w/o Behavior Modeling,6,1324,381.4001,682.3333,0.8079860
+Figure 6,26,PR-AUC,w/o Behavior Modeling,7,1325,381.3036,684.0910,0.8063006
+Figure 6,26,PR-AUC,w/o Behavior Modeling,8,1326,380.4575,686.3235,0.8041601
+Figure 6,26,PR-AUC,w/o Behavior Modeling,9,1327,381.1030,656.0521,0.8331855
+Figure 6,26,PR-AUC,w/o Behavior Modeling,10,1328,380.5592,673.0786,0.8168598
+Figure 6,26,PR-AUC,w/o Behavior Modeling,11,1329,380.5971,693.9271,0.7968695
+Figure 6,26,PR-AUC,w/o Behavior Modeling,12,1330,380.0733,666.6598,0.8230144
+Figure 6,26,PR-AUC,w/o Behavior Modeling,13,1331,380.7645,651.5879,0.8374659
+Figure 6,26,PR-AUC,w/o Behavior Modeling,14,1332,380.0402,665.2255,0.8243896
+Figure 6,26,PR-AUC,w/o Behavior Modeling,15,1333,380.3003,697.1621,0.7937676
+Figure 6,26,PR-AUC,w/o Behavior Modeling,16,1334,381.2365,684.2072,0.8061892
+Figure 6,26,PR-AUC,w/o Behavior Modeling,17,1335,380.0776,662.2914,0.8272030
+Figure 6,26,PR-AUC,w/o Behavior Modeling,18,1336,379.8345,687.0035,0.8035080
+Figure 6,26,PR-AUC,w/o Behavior Modeling,19,1337,379.8307,672.5925,0.8173258
+Figure 6,26,PR-AUC,w/o Behavior Modeling,20,1338,381.3899,668.4523,0.8212956
+Figure 6,26,PR-AUC,w/o Behavior Modeling,21,1339,380.6139,689.7476,0.8008769
+Figure 6,26,PR-AUC,w/o Behavior Modeling,22,1340,380.4395,678.8919,0.8112857
+Figure 6,26,PR-AUC,w/o Behavior Modeling,23,1341,381.1576,718.7119,0.7731048
+Figure 6,26,PR-AUC,w/o Behavior Modeling,24,1342,381.2022,690.9673,0.7997074
+Figure 6,26,PR-AUC,w/o Behavior Modeling,25,1343,380.3014,681.3079,0.8089692
+Figure 6,26,PR-AUC,w/o Behavior Modeling,26,1344,380.9478,693.7631,0.7970266
+Figure 6,26,PR-AUC,w/o Behavior Modeling,27,1345,381.0865,657.7171,0.8315890
+Figure 6,26,PR-AUC,w/o Behavior Modeling,28,1346,380.8781,696.0453,0.7948384
+Figure 6,26,PR-AUC,w/o Behavior Modeling,29,1347,379.9784,683.6542,0.8067195
+Figure 6,26,PR-AUC,w/o Behavior Modeling,30,1348,381.2739,676.5107,0.8135689
+Figure 6,26,PR-AUC,w/o Reliability Est.,1,1349,385.4410,663.5295,0.8260158
+Figure 6,26,PR-AUC,w/o Reliability Est.,2,1350,384.9821,649.0293,0.8399192
+Figure 6,26,PR-AUC,w/o Reliability Est.,3,1351,385.2374,667.9287,0.8217977
+Figure 6,26,PR-AUC,w/o Reliability Est.,4,1352,384.5440,635.0588,0.8533146
+Figure 6,26,PR-AUC,w/o Reliability Est.,5,1353,384.7055,641.8589,0.8467944
+Figure 6,26,PR-AUC,w/o Reliability Est.,6,1354,385.8461,659.0528,0.8303083
+Figure 6,26,PR-AUC,w/o Reliability Est.,7,1355,384.4769,672.0264,0.8178687
+Figure 6,26,PR-AUC,w/o Reliability Est.,8,1356,385.2219,640.0397,0.8485388
+Figure 6,26,PR-AUC,w/o Reliability Est.,9,1357,385.4114,655.3541,0.8338547
+Figure 6,26,PR-AUC,w/o Reliability Est.,10,1358,384.5746,641.2500,0.8473783
+Figure 6,26,PR-AUC,w/o Reliability Est.,11,1359,386.2173,670.7883,0.8190558
+Figure 6,26,PR-AUC,w/o Reliability Est.,12,1360,384.8813,660.4106,0.8290064
+Figure 6,26,PR-AUC,w/o Reliability Est.,13,1361,385.0209,654.1049,0.8350525
+Figure 6,26,PR-AUC,w/o Reliability Est.,14,1362,385.0205,653.6696,0.8354699
+Figure 6,26,PR-AUC,w/o Reliability Est.,15,1363,384.8890,658.8534,0.8304995
+Figure 6,26,PR-AUC,w/o Reliability Est.,16,1364,384.4795,647.6636,0.8412286
+Figure 6,26,PR-AUC,w/o Reliability Est.,17,1365,385.7814,665.2940,0.8243239
+Figure 6,26,PR-AUC,w/o Reliability Est.,18,1366,386.2062,655.6444,0.8335764
+Figure 6,26,PR-AUC,w/o Reliability Est.,19,1367,384.8781,652.9049,0.8362031
+Figure 6,26,PR-AUC,w/o Reliability Est.,20,1368,385.6628,648.7943,0.8401446
+Figure 6,26,PR-AUC,w/o Reliability Est.,21,1369,385.8038,646.7379,0.8421163
+Figure 6,26,PR-AUC,w/o Reliability Est.,22,1370,385.9944,665.8887,0.8237538
+Figure 6,26,PR-AUC,w/o Reliability Est.,23,1371,385.2328,670.1592,0.8196590
+Figure 6,26,PR-AUC,w/o Reliability Est.,24,1372,385.0187,640.8342,0.8477769
+Figure 6,26,PR-AUC,w/o Reliability Est.,25,1373,385.0587,650.6937,0.8383233
+Figure 6,26,PR-AUC,w/o Reliability Est.,26,1374,385.7515,661.9656,0.8275153
+Figure 6,26,PR-AUC,w/o Reliability Est.,27,1375,385.9378,637.9821,0.8505117
+Figure 6,26,PR-AUC,w/o Reliability Est.,28,1376,384.8018,652.9531,0.8361569
+Figure 6,26,PR-AUC,w/o Reliability Est.,29,1377,385.1404,641.8602,0.8467932
+Figure 6,26,PR-AUC,w/o Reliability Est.,30,1378,386.0901,653.4553,0.8356754
+Figure 6,26,PR-AUC,w/o Cross-Modal Int.,1,1379,390.6893,659.1734,0.8301926
+Figure 6,26,PR-AUC,w/o Cross-Modal Int.,2,1380,391.0079,681.7209,0.8085732
+Figure 6,26,PR-AUC,w/o Cross-Modal Int.,3,1381,390.5955,662.6826,0.8268278
+Figure 6,26,PR-AUC,w/o Cross-Modal Int.,4,1382,389.9497,652.2227,0.8368573
+Figure 6,26,PR-AUC,w/o Cross-Modal Int.,5,1383,390.3028,697.1158,0.7938119
+Figure 6,26,PR-AUC,w/o Cross-Modal Int.,6,1384,390.4287,677.9028,0.8122342
+Figure 6,26,PR-AUC,w/o Cross-Modal Int.,7,1385,389.3867,662.1403,0.8273478
+Figure 6,26,PR-AUC,w/o Cross-Modal Int.,8,1386,390.2203,671.0900,0.8187666
+Figure 6,26,PR-AUC,w/o Cross-Modal Int.,9,1387,390.5151,664.5027,0.8250826
+Figure 6,26,PR-AUC,w/o Cross-Modal Int.,10,1388,389.5457,675.6896,0.8143562
+Figure 6,26,PR-AUC,w/o Cross-Modal Int.,11,1389,390.6426,667.7672,0.8219525
+Figure 6,26,PR-AUC,w/o Cross-Modal Int.,12,1390,390.2905,670.5466,0.8192876
+Figure 6,26,PR-AUC,w/o Cross-Modal Int.,13,1391,390.9495,655.3636,0.8338456
+Figure 6,26,PR-AUC,w/o Cross-Modal Int.,14,1392,389.3223,665.8419,0.8237986
+Figure 6,26,PR-AUC,w/o Cross-Modal Int.,15,1393,389.7209,664.8876,0.8247136
+Figure 6,26,PR-AUC,w/o Cross-Modal Int.,16,1394,390.3223,673.4858,0.8164694
+Figure 6,26,PR-AUC,w/o Cross-Modal Int.,17,1395,389.7768,674.3546,0.8156363
+Figure 6,26,PR-AUC,w/o Cross-Modal Int.,18,1396,390.5242,673.7230,0.8162419
+Figure 6,26,PR-AUC,w/o Cross-Modal Int.,19,1397,390.6040,664.2354,0.8253390
+Figure 6,26,PR-AUC,w/o Cross-Modal Int.,20,1398,389.4298,673.5903,0.8163692
+Figure 6,26,PR-AUC,w/o Cross-Modal Int.,21,1399,390.1655,665.4363,0.8241875
+Figure 6,26,PR-AUC,w/o Cross-Modal Int.,22,1400,390.1566,644.9512,0.8438294
+Figure 6,26,PR-AUC,w/o Cross-Modal Int.,23,1401,389.9069,658.7670,0.8305823
+Figure 6,26,PR-AUC,w/o Cross-Modal Int.,24,1402,390.9151,672.5009,0.8174137
+Figure 6,26,PR-AUC,w/o Cross-Modal Int.,25,1403,390.7265,654.9801,0.8342133
+Figure 6,26,PR-AUC,w/o Cross-Modal Int.,26,1404,390.4935,673.4422,0.8165111
+Figure 6,26,PR-AUC,w/o Cross-Modal Int.,27,1405,390.5241,692.1425,0.7985806
+Figure 6,26,PR-AUC,w/o Cross-Modal Int.,28,1406,390.0723,680.3256,0.8099110
+Figure 6,26,PR-AUC,w/o Cross-Modal Int.,29,1407,390.8937,690.2228,0.8004213
+Figure 6,26,PR-AUC,w/o Cross-Modal Int.,30,1408,390.4888,672.7933,0.8171334
+Figure 6,26,PR-AUC,w/o Multitask Learning,1,1409,395.3199,667.6871,0.8220294
+Figure 6,26,PR-AUC,w/o Multitask Learning,2,1410,395.5573,650.2459,0.8387526
+Figure 6,26,PR-AUC,w/o Multitask Learning,3,1411,394.5062,675.9482,0.8141083
+Figure 6,26,PR-AUC,w/o Multitask Learning,4,1412,395.4595,656.4799,0.8327753
+Figure 6,26,PR-AUC,w/o Multitask Learning,5,1413,394.3652,656.7418,0.8325241
+Figure 6,26,PR-AUC,w/o Multitask Learning,6,1414,394.6337,667.0972,0.8225950
+Figure 6,26,PR-AUC,w/o Multitask Learning,7,1415,394.6163,659.8045,0.8295875
+Figure 6,26,PR-AUC,w/o Multitask Learning,8,1416,395.7662,677.8990,0.8122378
+Figure 6,26,PR-AUC,w/o Multitask Learning,9,1417,395.5480,652.9453,0.8361644
+Figure 6,26,PR-AUC,w/o Multitask Learning,10,1418,395.2701,665.6672,0.8239661
+Figure 6,26,PR-AUC,w/o Multitask Learning,11,1419,395.3164,669.5427,0.8202501
+Figure 6,26,PR-AUC,w/o Multitask Learning,12,1420,395.0213,651.5115,0.8375392
+Figure 6,26,PR-AUC,w/o Multitask Learning,13,1421,395.7099,671.6263,0.8182523
+Figure 6,26,PR-AUC,w/o Multitask Learning,14,1422,394.9035,679.7040,0.8105070
+Figure 6,26,PR-AUC,w/o Multitask Learning,15,1423,394.6965,681.4039,0.8088772
+Figure 6,26,PR-AUC,w/o Multitask Learning,16,1424,394.3076,656.5936,0.8326662
+Figure 6,26,PR-AUC,w/o Multitask Learning,17,1425,395.4221,678.2352,0.8119154
+Figure 6,26,PR-AUC,w/o Multitask Learning,18,1426,395.3296,643.4145,0.8453029
+Figure 6,26,PR-AUC,w/o Multitask Learning,19,1427,394.7034,687.4302,0.8030989
+Figure 6,26,PR-AUC,w/o Multitask Learning,20,1428,394.0610,644.0837,0.8446612
+Figure 6,26,PR-AUC,w/o Multitask Learning,21,1429,395.5166,661.1250,0.8283213
+Figure 6,26,PR-AUC,w/o Multitask Learning,22,1430,394.0364,664.6553,0.8249363
+Figure 6,26,PR-AUC,w/o Multitask Learning,23,1431,395.2746,669.7972,0.8200061
+Figure 6,26,PR-AUC,w/o Multitask Learning,24,1432,395.7514,658.9669,0.8303907
+Figure 6,26,PR-AUC,w/o Multitask Learning,25,1433,394.7988,663.9776,0.8255862
+Figure 6,26,PR-AUC,w/o Multitask Learning,26,1434,394.4362,650.8885,0.8381365
+Figure 6,26,PR-AUC,w/o Multitask Learning,27,1435,395.2767,662.2354,0.8272566
+Figure 6,26,PR-AUC,w/o Multitask Learning,28,1436,395.4775,661.8215,0.8276535
+Figure 6,26,PR-AUC,w/o Multitask Learning,29,1437,394.9933,667.7173,0.8220004
+Figure 6,26,PR-AUC,w/o Multitask Learning,30,1438,395.7456,664.1992,0.8253737
+Figure 6,26,PR-AUC,w/o Theory Consist.,1,1439,398.8781,648.4180,0.8405053
+Figure 6,26,PR-AUC,w/o Theory Consist.,2,1440,399.6885,640.8642,0.8477482
+Figure 6,26,PR-AUC,w/o Theory Consist.,3,1441,400.0706,659.6113,0.8297728
+Figure 6,26,PR-AUC,w/o Theory Consist.,4,1442,400.3286,643.9138,0.8448241
+Figure 6,26,PR-AUC,w/o Theory Consist.,5,1443,399.1063,646.1661,0.8426645
+Figure 6,26,PR-AUC,w/o Theory Consist.,6,1444,400.2165,642.7661,0.8459246
+Figure 6,26,PR-AUC,w/o Theory Consist.,7,1445,399.7742,644.8862,0.8438917
+Figure 6,26,PR-AUC,w/o Theory Consist.,8,1446,399.4949,622.2950,0.8655530
+Figure 6,26,PR-AUC,w/o Theory Consist.,9,1447,399.0212,654.5532,0.8346226
+Figure 6,26,PR-AUC,w/o Theory Consist.,10,1448,400.3333,653.4399,0.8356901
+Figure 6,26,PR-AUC,w/o Theory Consist.,11,1449,399.0669,654.4009,0.8347686
+Figure 6,26,PR-AUC,w/o Theory Consist.,12,1450,399.3397,653.6953,0.8354453
+Figure 6,26,PR-AUC,w/o Theory Consist.,13,1451,399.3044,654.5495,0.8346262
+Figure 6,26,PR-AUC,w/o Theory Consist.,14,1452,400.3442,635.5014,0.8528903
+Figure 6,26,PR-AUC,w/o Theory Consist.,15,1453,399.9888,633.0872,0.8552051
+Figure 6,26,PR-AUC,w/o Theory Consist.,16,1454,400.2106,653.8545,0.8352926
+Figure 6,26,PR-AUC,w/o Theory Consist.,17,1455,399.2336,656.5829,0.8326765
+Figure 6,26,PR-AUC,w/o Theory Consist.,18,1456,399.9033,642.9855,0.8457142
+Figure 6,26,PR-AUC,w/o Theory Consist.,19,1457,399.8083,653.6613,0.8354778
+Figure 6,26,PR-AUC,w/o Theory Consist.,20,1458,400.2752,641.3010,0.8473293
+Figure 6,26,PR-AUC,w/o Theory Consist.,21,1459,400.4062,645.7857,0.8430293
+Figure 6,26,PR-AUC,w/o Theory Consist.,22,1460,398.8074,663.7101,0.8258426
+Figure 6,26,PR-AUC,w/o Theory Consist.,23,1461,399.9912,631.7626,0.8564751
+Figure 6,26,PR-AUC,w/o Theory Consist.,24,1462,398.8784,629.1723,0.8589588
+Figure 6,26,PR-AUC,w/o Theory Consist.,25,1463,399.7673,654.2930,0.8348722
+Figure 6,26,PR-AUC,w/o Theory Consist.,26,1464,399.3001,651.9455,0.8371230
+Figure 6,26,PR-AUC,w/o Theory Consist.,27,1465,399.3344,644.9207,0.8438587
+Figure 6,26,PR-AUC,w/o Theory Consist.,28,1466,399.4170,644.4139,0.8443446
+Figure 6,26,PR-AUC,w/o Theory Consist.,29,1467,399.8969,641.0339,0.8475855
+Figure 6,26,PR-AUC,w/o Theory Consist.,30,1468,399.3831,626.9370,0.8611021
+Figure 6,26,PR-AUC,w/o Quality Cue,1,1469,404.8657,654.0722,0.8350838
+Figure 6,26,PR-AUC,w/o Quality Cue,2,1470,404.2787,677.5393,0.8125827
+Figure 6,26,PR-AUC,w/o Quality Cue,3,1471,403.6775,658.8234,0.8305282
+Figure 6,26,PR-AUC,w/o Quality Cue,4,1472,404.9570,663.3581,0.8261802
+Figure 6,26,PR-AUC,w/o Quality Cue,5,1473,404.0663,666.6917,0.8229838
+Figure 6,26,PR-AUC,w/o Quality Cue,6,1474,404.3293,659.1771,0.8301890
+Figure 6,26,PR-AUC,w/o Quality Cue,7,1475,404.7812,637.4969,0.8509769
+Figure 6,26,PR-AUC,w/o Quality Cue,8,1476,404.1498,649.5620,0.8394085
+Figure 6,26,PR-AUC,w/o Quality Cue,9,1477,403.6564,662.2025,0.8272882
+Figure 6,26,PR-AUC,w/o Quality Cue,10,1478,404.2240,650.2739,0.8387258
+Figure 6,26,PR-AUC,w/o Quality Cue,11,1479,405.2445,641.6512,0.8469935
+Figure 6,26,PR-AUC,w/o Quality Cue,12,1480,404.7030,646.6022,0.8422463
+Figure 6,26,PR-AUC,w/o Quality Cue,13,1481,404.7562,655.6236,0.8335963
+Figure 6,26,PR-AUC,w/o Quality Cue,14,1482,404.6861,662.9926,0.8265307
+Figure 6,26,PR-AUC,w/o Quality Cue,15,1483,403.9111,648.9635,0.8399823
+Figure 6,26,PR-AUC,w/o Quality Cue,16,1484,404.3034,652.1417,0.8369349
+Figure 6,26,PR-AUC,w/o Quality Cue,17,1485,404.8983,646.9093,0.8419519
+Figure 6,26,PR-AUC,w/o Quality Cue,18,1486,403.7365,649.6212,0.8393517
+Figure 6,26,PR-AUC,w/o Quality Cue,19,1487,404.0522,645.2994,0.8434955
+Figure 6,26,PR-AUC,w/o Quality Cue,20,1488,404.0494,661.8276,0.8276476
+Figure 6,26,PR-AUC,w/o Quality Cue,21,1489,404.3279,642.5060,0.8461739
+Figure 6,26,PR-AUC,w/o Quality Cue,22,1490,405.3087,654.1847,0.8349760
+Figure 6,26,PR-AUC,w/o Quality Cue,23,1491,403.6759,634.6021,0.8537526
+Figure 6,26,PR-AUC,w/o Quality Cue,24,1492,404.4829,663.4332,0.8261081
+Figure 6,26,PR-AUC,w/o Quality Cue,25,1493,403.8760,638.1406,0.8503597
+Figure 6,26,PR-AUC,w/o Quality Cue,26,1494,405.2914,654.1814,0.8349791
+Figure 6,26,PR-AUC,w/o Quality Cue,27,1495,403.7578,663.0393,0.8264858
+Figure 6,26,PR-AUC,w/o Quality Cue,28,1496,404.2771,661.2921,0.8281612
+Figure 6,26,PR-AUC,w/o Quality Cue,29,1497,404.8750,659.5865,0.8297965
+Figure 6,26,PR-AUC,w/o Quality Cue,30,1498,404.8154,651.8218,0.8372416
+Figure 6,26,PR-AUC,w/o Teacher Feedback,1,1499,409.0809,644.4376,0.8443219
+Figure 6,26,PR-AUC,w/o Teacher Feedback,2,1500,408.9446,628.7316,0.8593814
+Figure 6,26,PR-AUC,w/o Teacher Feedback,3,1501,409.0360,643.0530,0.8456495
+Figure 6,26,PR-AUC,w/o Teacher Feedback,4,1502,408.7975,640.4658,0.8481302
+Figure 6,26,PR-AUC,w/o Teacher Feedback,5,1503,408.6920,643.2690,0.8454423
+Figure 6,26,PR-AUC,w/o Teacher Feedback,6,1504,409.1888,641.4983,0.8471402
+Figure 6,26,PR-AUC,w/o Teacher Feedback,7,1505,408.8051,651.9346,0.8371335
+Figure 6,26,PR-AUC,w/o Teacher Feedback,8,1506,408.8389,655.1614,0.8340395
+Figure 6,26,PR-AUC,w/o Teacher Feedback,9,1507,409.4995,626.6780,0.8613505
+Figure 6,26,PR-AUC,w/o Teacher Feedback,10,1508,410.0571,649.5944,0.8393773
+Figure 6,26,PR-AUC,w/o Teacher Feedback,11,1509,409.4044,650.9501,0.8380775
+Figure 6,26,PR-AUC,w/o Teacher Feedback,12,1510,408.4625,661.8570,0.8276195
+Figure 6,26,PR-AUC,w/o Teacher Feedback,13,1511,408.4600,647.6420,0.8412493
+Figure 6,26,PR-AUC,w/o Teacher Feedback,14,1512,410.0265,654.0635,0.8350922
+Figure 6,26,PR-AUC,w/o Teacher Feedback,15,1513,408.8565,626.2319,0.8617782
+Figure 6,26,PR-AUC,w/o Teacher Feedback,16,1514,408.4894,632.1660,0.8560884
+Figure 6,26,PR-AUC,w/o Teacher Feedback,17,1515,409.3962,648.1037,0.8408067
+Figure 6,26,PR-AUC,w/o Teacher Feedback,18,1516,409.4402,620.5023,0.8672720
+Figure 6,26,PR-AUC,w/o Teacher Feedback,19,1517,409.4847,632.4293,0.8558359
+Figure 6,26,PR-AUC,w/o Teacher Feedback,20,1518,408.8030,644.6934,0.8440766
+Figure 6,26,PR-AUC,w/o Teacher Feedback,21,1519,408.3518,665.1047,0.8245054
+Figure 6,26,PR-AUC,w/o Teacher Feedback,22,1520,410.0508,620.1409,0.8676185
+Figure 6,26,PR-AUC,w/o Teacher Feedback,23,1521,408.7735,654.6875,0.8344939
+Figure 6,26,PR-AUC,w/o Teacher Feedback,24,1522,409.5339,657.0887,0.8321915
+Figure 6,26,PR-AUC,w/o Teacher Feedback,25,1523,409.5887,632.0463,0.8562032
+Figure 6,26,PR-AUC,w/o Teacher Feedback,26,1524,409.4159,618.7441,0.8689578
+Figure 6,26,PR-AUC,w/o Teacher Feedback,27,1525,408.8845,628.6512,0.8594585
+Figure 6,26,PR-AUC,w/o Teacher Feedback,28,1526,408.8097,636.3514,0.8520753
+Figure 6,26,PR-AUC,w/o Teacher Feedback,29,1527,409.3938,636.0618,0.8523529
+Figure 6,26,PR-AUC,w/o Teacher Feedback,30,1528,409.8739,633.6340,0.8546808
+Figure 6,26,PR-AUC,Text + Behavior Only,1,1529,414.7877,640.7207,0.8478858
+Figure 6,26,PR-AUC,Text + Behavior Only,2,1530,413.2838,618.7731,0.8689300
+Figure 6,26,PR-AUC,Text + Behavior Only,3,1531,413.3713,644.8366,0.8439393
+Figure 6,26,PR-AUC,Text + Behavior Only,4,1532,414.7841,636.0284,0.8523849
+Figure 6,26,PR-AUC,Text + Behavior Only,5,1533,414.4118,643.9199,0.8448183
+Figure 6,26,PR-AUC,Text + Behavior Only,6,1534,414.6737,645.8046,0.8430111
+Figure 6,26,PR-AUC,Text + Behavior Only,7,1535,413.4568,635.1880,0.8531908
+Figure 6,26,PR-AUC,Text + Behavior Only,8,1536,414.1454,647.8007,0.8410972
+Figure 6,26,PR-AUC,Text + Behavior Only,9,1537,414.3485,641.9846,0.8466739
+Figure 6,26,PR-AUC,Text + Behavior Only,10,1538,414.3109,641.4183,0.8472169
+Figure 6,26,PR-AUC,Text + Behavior Only,11,1539,413.8245,651.7410,0.8373191
+Figure 6,26,PR-AUC,Text + Behavior Only,12,1540,413.1220,634.4271,0.8539204
+Figure 6,26,PR-AUC,Text + Behavior Only,13,1541,414.1371,646.5980,0.8422504
+Figure 6,26,PR-AUC,Text + Behavior Only,14,1542,413.5471,652.6552,0.8364425
+Figure 6,26,PR-AUC,Text + Behavior Only,15,1543,413.8997,639.1779,0.8493651
+Figure 6,26,PR-AUC,Text + Behavior Only,16,1544,414.8072,654.1437,0.8350153
+Figure 6,26,PR-AUC,Text + Behavior Only,17,1545,413.8081,644.4794,0.8442818
+Figure 6,26,PR-AUC,Text + Behavior Only,18,1546,414.5965,644.8684,0.8439088
+Figure 6,26,PR-AUC,Text + Behavior Only,19,1547,413.4316,633.4482,0.8548590
+Figure 6,26,PR-AUC,Text + Behavior Only,20,1548,414.2972,639.8225,0.8487470
+Figure 6,26,PR-AUC,Text + Behavior Only,21,1549,414.8419,645.0343,0.8437497
+Figure 6,26,PR-AUC,Text + Behavior Only,22,1550,413.2767,636.2446,0.8521777
+Figure 6,26,PR-AUC,Text + Behavior Only,23,1551,413.1093,630.2744,0.8579021
+Figure 6,26,PR-AUC,Text + Behavior Only,24,1552,413.8699,638.9557,0.8495781
+Figure 6,26,PR-AUC,Text + Behavior Only,25,1553,413.2601,644.6653,0.8441036
+Figure 6,26,PR-AUC,Text + Behavior Only,26,1554,414.4330,658.4548,0.8308817
+Figure 6,26,PR-AUC,Text + Behavior Only,27,1555,414.7302,655.8817,0.8333489
+Figure 6,26,PR-AUC,Text + Behavior Only,28,1556,413.8707,647.9565,0.8409478
+Figure 6,26,PR-AUC,Text + Behavior Only,29,1557,413.5572,651.1301,0.8379049
+Figure 6,26,PR-AUC,Text + Behavior Only,30,1558,413.8714,646.7233,0.8421303
+Figure 6,26,PR-AUC,Full MLBS-Net,1,1559,419.1580,615.2552,0.8723031
+Figure 6,26,PR-AUC,Full MLBS-Net,2,1560,417.8802,610.9952,0.8763878
+Figure 6,26,PR-AUC,Full MLBS-Net,3,1561,418.9183,619.2756,0.8684482
+Figure 6,26,PR-AUC,Full MLBS-Net,4,1562,418.9609,631.6060,0.8566253
+Figure 6,26,PR-AUC,Full MLBS-Net,5,1563,419.0046,617.4512,0.8701975
+Figure 6,26,PR-AUC,Full MLBS-Net,6,1564,418.2969,626.2205,0.8617891
+Figure 6,26,PR-AUC,Full MLBS-Net,7,1565,419.1411,625.1965,0.8627710
+Figure 6,26,PR-AUC,Full MLBS-Net,8,1566,418.0275,615.8937,0.8716908
+Figure 6,26,PR-AUC,Full MLBS-Net,9,1567,418.2204,610.4545,0.8769062
+Figure 6,26,PR-AUC,Full MLBS-Net,10,1568,419.4334,620.6086,0.8671701
+Figure 6,26,PR-AUC,Full MLBS-Net,11,1569,419.1853,618.2094,0.8694705
+Figure 6,26,PR-AUC,Full MLBS-Net,12,1570,417.8886,606.5838,0.8806176
+Figure 6,26,PR-AUC,Full MLBS-Net,13,1571,418.3082,618.7774,0.8689259
+Figure 6,26,PR-AUC,Full MLBS-Net,14,1572,418.2475,599.0792,0.8878133
+Figure 6,26,PR-AUC,Full MLBS-Net,15,1573,418.3484,616.0678,0.8715239
+Figure 6,26,PR-AUC,Full MLBS-Net,16,1574,418.3068,635.4769,0.8529138
+Figure 6,26,PR-AUC,Full MLBS-Net,17,1575,417.9758,614.5006,0.8730266
+Figure 6,26,PR-AUC,Full MLBS-Net,18,1576,418.6848,617.6059,0.8700492
+Figure 6,26,PR-AUC,Full MLBS-Net,19,1577,419.1746,610.0251,0.8773179
+Figure 6,26,PR-AUC,Full MLBS-Net,20,1578,418.9492,615.1694,0.8723854
+Figure 6,26,PR-AUC,Full MLBS-Net,21,1579,419.0675,621.9412,0.8658923
+Figure 6,26,PR-AUC,Full MLBS-Net,22,1580,418.0091,631.0009,0.8572056
+Figure 6,26,PR-AUC,Full MLBS-Net,23,1581,419.5658,622.5300,0.8653278
+Figure 6,26,PR-AUC,Full MLBS-Net,24,1582,419.3637,627.8823,0.8601958
+Figure 6,26,PR-AUC,Full MLBS-Net,25,1583,419.3040,625.6296,0.8623557
+Figure 6,26,PR-AUC,Full MLBS-Net,26,1584,419.3360,615.8752,0.8717086
+Figure 6,26,PR-AUC,Full MLBS-Net,27,1585,419.5322,606.8533,0.8803592
+Figure 6,26,PR-AUC,Full MLBS-Net,28,1586,418.8374,617.4931,0.8701573
+Figure 6,26,PR-AUC,Full MLBS-Net,29,1587,418.2222,630.7638,0.8574329
+Figure 6,26,PR-AUC,Full MLBS-Net,30,1588,418.9672,617.0765,0.8705567
+Figure 6,26,Conf.,w/o Textual Encoding,1,1589,435.8863,639.4343,0.8491193
+Figure 6,26,Conf.,w/o Textual Encoding,2,1590,435.8774,655.3950,0.8338155
+Figure 6,26,Conf.,w/o Textual Encoding,3,1591,435.4902,633.6921,0.8546251
+Figure 6,26,Conf.,w/o Textual Encoding,4,1592,434.6800,660.0175,0.8293833
+Figure 6,26,Conf.,w/o Textual Encoding,5,1593,435.2213,641.3508,0.8472817
+Figure 6,26,Conf.,w/o Textual Encoding,6,1594,436.2045,626.2988,0.8617140
+Figure 6,26,Conf.,w/o Textual Encoding,7,1595,435.6029,656.1567,0.8330851
+Figure 6,26,Conf.,w/o Textual Encoding,8,1596,435.5204,652.1747,0.8369033
+Figure 6,26,Conf.,w/o Textual Encoding,9,1597,435.0385,645.9238,0.8428968
+Figure 6,26,Conf.,w/o Textual Encoding,10,1598,435.2166,651.5850,0.8374687
+Figure 6,26,Conf.,w/o Textual Encoding,11,1599,436.1590,661.4142,0.8280440
+Figure 6,26,Conf.,w/o Textual Encoding,12,1600,435.7496,646.2156,0.8426170
+Figure 6,26,Conf.,w/o Textual Encoding,13,1601,435.9659,656.8303,0.8324393
+Figure 6,26,Conf.,w/o Textual Encoding,14,1602,435.3702,642.4139,0.8462623
+Figure 6,26,Conf.,w/o Textual Encoding,15,1603,435.6848,655.4892,0.8337252
+Figure 6,26,Conf.,w/o Textual Encoding,16,1604,435.0018,632.3109,0.8559494
+Figure 6,26,Conf.,w/o Textual Encoding,17,1605,435.8193,654.2111,0.8349507
+Figure 6,26,Conf.,w/o Textual Encoding,18,1606,435.3224,649.8821,0.8391014
+Figure 6,26,Conf.,w/o Textual Encoding,19,1607,435.3491,639.2232,0.8493216
+Figure 6,26,Conf.,w/o Textual Encoding,20,1608,435.7189,658.4125,0.8309222
+Figure 6,26,Conf.,w/o Textual Encoding,21,1609,436.2322,644.7241,0.8440472
+Figure 6,26,Conf.,w/o Textual Encoding,22,1610,434.6720,634.5898,0.8537643
+Figure 6,26,Conf.,w/o Textual Encoding,23,1611,436.0327,661.9476,0.8275326
+Figure 6,26,Conf.,w/o Textual Encoding,24,1612,435.0805,645.1262,0.8436617
+Figure 6,26,Conf.,w/o Textual Encoding,25,1613,435.3515,644.4199,0.8443389
+Figure 6,26,Conf.,w/o Textual Encoding,26,1614,434.5967,639.5208,0.8490363
+Figure 6,26,Conf.,w/o Textual Encoding,27,1615,435.0960,658.4697,0.8308674
+Figure 6,26,Conf.,w/o Textual Encoding,28,1616,435.4566,659.2535,0.8301158
+Figure 6,26,Conf.,w/o Textual Encoding,29,1617,434.6581,641.9601,0.8466974
+Figure 6,26,Conf.,w/o Textual Encoding,30,1618,435.4359,644.0716,0.8446728
+Figure 6,26,Conf.,w/o Behavior Modeling,1,1619,440.9854,648.5146,0.8404127
+Figure 6,26,Conf.,w/o Behavior Modeling,2,1620,439.5157,678.5211,0.8116413
+Figure 6,26,Conf.,w/o Behavior Modeling,3,1621,440.6945,651.4151,0.8376316
+Figure 6,26,Conf.,w/o Behavior Modeling,4,1622,440.0599,663.4393,0.8261023
+Figure 6,26,Conf.,w/o Behavior Modeling,5,1623,440.4990,673.7825,0.8161849
+Figure 6,26,Conf.,w/o Behavior Modeling,6,1624,439.7926,658.7266,0.8306210
+Figure 6,26,Conf.,w/o Behavior Modeling,7,1625,439.6124,661.4700,0.8279906
+Figure 6,26,Conf.,w/o Behavior Modeling,8,1626,439.6142,669.8058,0.8199978
+Figure 6,26,Conf.,w/o Behavior Modeling,9,1627,439.4532,662.8181,0.8266980
+Figure 6,26,Conf.,w/o Behavior Modeling,10,1628,439.6592,667.5646,0.8221468
+Figure 6,26,Conf.,w/o Behavior Modeling,11,1629,440.5152,662.3621,0.8271351
+Figure 6,26,Conf.,w/o Behavior Modeling,12,1630,440.9042,656.6405,0.8326213
+Figure 6,26,Conf.,w/o Behavior Modeling,13,1631,440.7833,647.0051,0.8418601
+Figure 6,26,Conf.,w/o Behavior Modeling,14,1632,440.5526,676.4556,0.8136217
+Figure 6,26,Conf.,w/o Behavior Modeling,15,1633,439.5247,641.3001,0.8473302
+Figure 6,26,Conf.,w/o Behavior Modeling,16,1634,439.8444,683.9050,0.8064790
+Figure 6,26,Conf.,w/o Behavior Modeling,17,1635,439.8813,665.1291,0.8244821
+Figure 6,26,Conf.,w/o Behavior Modeling,18,1636,439.7742,657.4103,0.8318831
+Figure 6,26,Conf.,w/o Behavior Modeling,19,1637,440.2483,660.6155,0.8288098
+Figure 6,26,Conf.,w/o Behavior Modeling,20,1638,440.2850,670.0404,0.8197729
+Figure 6,26,Conf.,w/o Behavior Modeling,21,1639,439.9655,665.7167,0.8239187
+Figure 6,26,Conf.,w/o Behavior Modeling,22,1640,439.9599,668.6877,0.8210699
+Figure 6,26,Conf.,w/o Behavior Modeling,23,1641,440.8091,669.6927,0.8201063
+Figure 6,26,Conf.,w/o Behavior Modeling,24,1642,440.7389,654.6854,0.8344959
+Figure 6,26,Conf.,w/o Behavior Modeling,25,1643,439.8777,659.8227,0.8295701
+Figure 6,26,Conf.,w/o Behavior Modeling,26,1644,440.9615,670.7726,0.8190708
+Figure 6,26,Conf.,w/o Behavior Modeling,27,1645,441.0313,654.1639,0.8349959
+Figure 6,26,Conf.,w/o Behavior Modeling,28,1646,439.9116,660.3412,0.8290729
+Figure 6,26,Conf.,w/o Behavior Modeling,29,1647,439.9611,655.0685,0.8341285
+Figure 6,26,Conf.,w/o Behavior Modeling,30,1648,440.2315,656.9796,0.8322962
+Figure 6,26,Conf.,w/o Reliability Est.,1,1649,445.7801,638.9885,0.8495467
+Figure 6,26,Conf.,w/o Reliability Est.,2,1650,445.6642,641.8551,0.8467981
+Figure 6,26,Conf.,w/o Reliability Est.,3,1651,444.2802,660.6682,0.8287593
+Figure 6,26,Conf.,w/o Reliability Est.,4,1652,444.7992,649.2119,0.8397441
+Figure 6,26,Conf.,w/o Reliability Est.,5,1653,445.0865,652.2736,0.8368084
+Figure 6,26,Conf.,w/o Reliability Est.,6,1654,444.9967,645.4849,0.8433177
+Figure 6,26,Conf.,w/o Reliability Est.,7,1655,444.4435,667.3884,0.8223157
+Figure 6,26,Conf.,w/o Reliability Est.,8,1656,445.6329,651.8918,0.8371745
+Figure 6,26,Conf.,w/o Reliability Est.,9,1657,445.3076,648.3965,0.8405259
+Figure 6,26,Conf.,w/o Reliability Est.,10,1658,445.5955,674.8394,0.8151714
+Figure 6,26,Conf.,w/o Reliability Est.,11,1659,445.6328,669.4377,0.8203508
+Figure 6,26,Conf.,w/o Reliability Est.,12,1660,445.4353,677.4722,0.8126470
+Figure 6,26,Conf.,w/o Reliability Est.,13,1661,444.8823,660.8600,0.8285754
+Figure 6,26,Conf.,w/o Reliability Est.,14,1662,445.1888,651.5962,0.8374579
+Figure 6,26,Conf.,w/o Reliability Est.,15,1663,444.3836,644.2296,0.8445213
+Figure 6,26,Conf.,w/o Reliability Est.,16,1664,445.3016,657.6358,0.8316669
+Figure 6,26,Conf.,w/o Reliability Est.,17,1665,444.4174,643.0446,0.8456576
+Figure 6,26,Conf.,w/o Reliability Est.,18,1666,445.3380,671.2854,0.8185792
+Figure 6,26,Conf.,w/o Reliability Est.,19,1667,444.5074,674.3198,0.8156696
+Figure 6,26,Conf.,w/o Reliability Est.,20,1668,444.3070,658.8527,0.8305002
+Figure 6,26,Conf.,w/o Reliability Est.,21,1669,444.3924,654.7263,0.8344567
+Figure 6,26,Conf.,w/o Reliability Est.,22,1670,444.1003,658.6382,0.8307058
+Figure 6,26,Conf.,w/o Reliability Est.,23,1671,445.3823,677.7371,0.8123931
+Figure 6,26,Conf.,w/o Reliability Est.,24,1672,445.4068,659.1678,0.8301979
+Figure 6,26,Conf.,w/o Reliability Est.,25,1673,445.0178,670.5756,0.8192598
+Figure 6,26,Conf.,w/o Reliability Est.,26,1674,444.3854,652.0456,0.8370270
+Figure 6,26,Conf.,w/o Reliability Est.,27,1675,444.2462,654.8904,0.8342993
+Figure 6,26,Conf.,w/o Reliability Est.,28,1676,444.1310,667.1534,0.8225410
+Figure 6,26,Conf.,w/o Reliability Est.,29,1677,444.3932,663.1547,0.8263752
+Figure 6,26,Conf.,w/o Reliability Est.,30,1678,445.6902,668.2736,0.8214670
+Figure 6,26,Conf.,w/o Cross-Modal Int.,1,1679,449.2984,672.7402,0.8171842
+Figure 6,26,Conf.,w/o Cross-Modal Int.,2,1680,449.5000,655.4483,0.8337644
+Figure 6,26,Conf.,w/o Cross-Modal Int.,3,1681,449.0548,669.5227,0.8202693
+Figure 6,26,Conf.,w/o Cross-Modal Int.,4,1682,449.2641,675.2174,0.8148090
+Figure 6,26,Conf.,w/o Cross-Modal Int.,5,1683,449.7951,664.2822,0.8252941
+Figure 6,26,Conf.,w/o Cross-Modal Int.,6,1684,449.9534,695.9929,0.7948887
+Figure 6,26,Conf.,w/o Cross-Modal Int.,7,1685,449.3052,670.4750,0.8193562
+Figure 6,26,Conf.,w/o Cross-Modal Int.,8,1686,448.9697,664.8928,0.8247087
+Figure 6,26,Conf.,w/o Cross-Modal Int.,9,1687,449.5658,688.3529,0.8022142
+Figure 6,26,Conf.,w/o Cross-Modal Int.,10,1688,449.2853,661.0038,0.8284376
+Figure 6,26,Conf.,w/o Cross-Modal Int.,11,1689,449.2591,669.4020,0.8203850
+Figure 6,26,Conf.,w/o Cross-Modal Int.,12,1690,450.5832,677.2635,0.8128471
+Figure 6,26,Conf.,w/o Cross-Modal Int.,13,1691,449.9687,666.3329,0.8233278
+Figure 6,26,Conf.,w/o Cross-Modal Int.,14,1692,449.8624,649.2507,0.8397069
+Figure 6,26,Conf.,w/o Cross-Modal Int.,15,1693,449.6100,671.0356,0.8188186
+Figure 6,26,Conf.,w/o Cross-Modal Int.,16,1694,449.6336,670.3436,0.8194822
+Figure 6,26,Conf.,w/o Cross-Modal Int.,17,1695,449.8338,677.7232,0.8124063
+Figure 6,26,Conf.,w/o Cross-Modal Int.,18,1696,450.1120,681.7957,0.8085015
+Figure 6,26,Conf.,w/o Cross-Modal Int.,19,1697,450.1222,664.2726,0.8253033
+Figure 6,26,Conf.,w/o Cross-Modal Int.,20,1698,449.1735,681.8607,0.8084391
+Figure 6,26,Conf.,w/o Cross-Modal Int.,21,1699,449.7609,672.1860,0.8177157
+Figure 6,26,Conf.,w/o Cross-Modal Int.,22,1700,449.6032,677.9140,0.8122234
+Figure 6,26,Conf.,w/o Cross-Modal Int.,23,1701,450.4234,667.9370,0.8217898
+Figure 6,26,Conf.,w/o Cross-Modal Int.,24,1702,449.9957,669.4525,0.8203366
+Figure 6,26,Conf.,w/o Cross-Modal Int.,25,1703,449.8188,662.1116,0.8273754
+Figure 6,26,Conf.,w/o Cross-Modal Int.,26,1704,449.0728,678.2515,0.8118998
+Figure 6,26,Conf.,w/o Cross-Modal Int.,27,1705,449.9496,675.7469,0.8143013
+Figure 6,26,Conf.,w/o Cross-Modal Int.,28,1706,449.0760,683.1401,0.8072124
+Figure 6,26,Conf.,w/o Cross-Modal Int.,29,1707,449.4695,677.5660,0.8125571
+Figure 6,26,Conf.,w/o Cross-Modal Int.,30,1708,449.1219,668.9974,0.8207730
+Figure 6,26,Conf.,w/o Multitask Learning,1,1709,454.8738,657.5281,0.8317702
+Figure 6,26,Conf.,w/o Multitask Learning,2,1710,454.0049,676.4695,0.8136085
+Figure 6,26,Conf.,w/o Multitask Learning,3,1711,454.3369,673.0718,0.8168663
+Figure 6,26,Conf.,w/o Multitask Learning,4,1712,455.2380,653.4407,0.8356894
+Figure 6,26,Conf.,w/o Multitask Learning,5,1713,454.0014,658.8134,0.8305378
+Figure 6,26,Conf.,w/o Multitask Learning,6,1714,454.5443,662.1442,0.8273441
+Figure 6,26,Conf.,w/o Multitask Learning,7,1715,454.3859,660.2442,0.8291659
+Figure 6,26,Conf.,w/o Multitask Learning,8,1716,453.6684,657.1547,0.8321282
+Figure 6,26,Conf.,w/o Multitask Learning,9,1717,455.0539,665.4836,0.8241421
+Figure 6,26,Conf.,w/o Multitask Learning,10,1718,453.7595,667.7227,0.8219952
+Figure 6,26,Conf.,w/o Multitask Learning,11,1719,454.4842,658.5790,0.8307626
+Figure 6,26,Conf.,w/o Multitask Learning,12,1720,454.6388,669.6006,0.8201946
+Figure 6,26,Conf.,w/o Multitask Learning,13,1721,454.7600,656.5852,0.8326743
+Figure 6,26,Conf.,w/o Multitask Learning,14,1722,454.8677,676.3983,0.8136768
+Figure 6,26,Conf.,w/o Multitask Learning,15,1723,454.0890,650.7572,0.8382624
+Figure 6,26,Conf.,w/o Multitask Learning,16,1724,453.6538,655.9813,0.8332534
+Figure 6,26,Conf.,w/o Multitask Learning,17,1725,454.9299,658.0140,0.8313043
+Figure 6,26,Conf.,w/o Multitask Learning,18,1726,454.5941,651.1934,0.8378442
+Figure 6,26,Conf.,w/o Multitask Learning,19,1727,455.1315,644.7845,0.8439893
+Figure 6,26,Conf.,w/o Multitask Learning,20,1728,455.1051,650.8960,0.8381293
+Figure 6,26,Conf.,w/o Multitask Learning,21,1729,455.1444,677.6964,0.8124321
+Figure 6,26,Conf.,w/o Multitask Learning,22,1730,454.5036,672.4278,0.8174838
+Figure 6,26,Conf.,w/o Multitask Learning,23,1731,454.2327,666.2820,0.8233766
+Figure 6,26,Conf.,w/o Multitask Learning,24,1732,455.0518,660.1723,0.8292348
+Figure 6,26,Conf.,w/o Multitask Learning,25,1733,454.4432,655.5583,0.8336589
+Figure 6,26,Conf.,w/o Multitask Learning,26,1734,453.9641,667.2293,0.8224683
+Figure 6,26,Conf.,w/o Multitask Learning,27,1735,455.1653,658.6642,0.8306809
+Figure 6,26,Conf.,w/o Multitask Learning,28,1736,455.2146,667.5075,0.8222016
+Figure 6,26,Conf.,w/o Multitask Learning,29,1737,454.4701,666.1572,0.8234963
+Figure 6,26,Conf.,w/o Multitask Learning,30,1738,453.7715,673.6207,0.8163400
+Figure 6,26,Conf.,w/o Theory Consist.,1,1739,459.0992,644.1638,0.8445844
+Figure 6,26,Conf.,w/o Theory Consist.,2,1740,459.8428,649.3480,0.8396136
+Figure 6,26,Conf.,w/o Theory Consist.,3,1741,460.0185,654.1957,0.8349654
+Figure 6,26,Conf.,w/o Theory Consist.,4,1742,458.7695,648.7859,0.8401525
+Figure 6,26,Conf.,w/o Theory Consist.,5,1743,458.5254,642.9639,0.8457350
+Figure 6,26,Conf.,w/o Theory Consist.,6,1744,459.9748,627.7147,0.8603564
+Figure 6,26,Conf.,w/o Theory Consist.,7,1745,459.1021,647.0061,0.8418591
+Figure 6,26,Conf.,w/o Theory Consist.,8,1746,459.3745,640.8203,0.8477903
+Figure 6,26,Conf.,w/o Theory Consist.,9,1747,460.1370,642.8245,0.8458686
+Figure 6,26,Conf.,w/o Theory Consist.,10,1748,458.5246,632.7722,0.8555072
+Figure 6,26,Conf.,w/o Theory Consist.,11,1749,459.5651,621.6041,0.8662155
+Figure 6,26,Conf.,w/o Theory Consist.,12,1750,458.5381,647.1166,0.8417531
+Figure 6,26,Conf.,w/o Theory Consist.,13,1751,459.0771,646.7710,0.8420845
+Figure 6,26,Conf.,w/o Theory Consist.,14,1752,459.8433,633.9755,0.8543533
+Figure 6,26,Conf.,w/o Theory Consist.,15,1753,459.1809,636.9981,0.8514552
+Figure 6,26,Conf.,w/o Theory Consist.,16,1754,460.1891,627.2795,0.8607737
+Figure 6,26,Conf.,w/o Theory Consist.,17,1755,459.4055,637.8154,0.8506715
+Figure 6,26,Conf.,w/o Theory Consist.,18,1756,458.9800,645.6851,0.8431257
+Figure 6,26,Conf.,w/o Theory Consist.,19,1757,458.7993,637.7593,0.8507253
+Figure 6,26,Conf.,w/o Theory Consist.,20,1758,459.0325,633.4370,0.8548697
+Figure 6,26,Conf.,w/o Theory Consist.,21,1759,459.0719,635.8417,0.8525639
+Figure 6,26,Conf.,w/o Theory Consist.,22,1760,458.5284,638.4550,0.8500583
+Figure 6,26,Conf.,w/o Theory Consist.,23,1761,459.0666,633.7877,0.8545335
+Figure 6,26,Conf.,w/o Theory Consist.,24,1762,459.2359,632.9315,0.8553544
+Figure 6,26,Conf.,w/o Theory Consist.,25,1763,459.6982,631.1555,0.8570573
+Figure 6,26,Conf.,w/o Theory Consist.,26,1764,459.5801,637.2749,0.8511898
+Figure 6,26,Conf.,w/o Theory Consist.,27,1765,459.6732,644.0817,0.8446631
+Figure 6,26,Conf.,w/o Theory Consist.,28,1766,458.4205,641.4633,0.8471737
+Figure 6,26,Conf.,w/o Theory Consist.,29,1767,458.7948,632.6210,0.8556521
+Figure 6,26,Conf.,w/o Theory Consist.,30,1768,459.5890,649.5034,0.8394646
+Figure 6,26,Conf.,w/o Quality Cue,1,1769,464.0408,662.8102,0.8267055
+Figure 6,26,Conf.,w/o Quality Cue,2,1770,463.1847,673.1027,0.8168367
+Figure 6,26,Conf.,w/o Quality Cue,3,1771,464.6141,667.9463,0.8217808
+Figure 6,26,Conf.,w/o Quality Cue,4,1772,464.5574,647.6096,0.8412805
+Figure 6,26,Conf.,w/o Quality Cue,5,1773,464.1561,651.5023,0.8375479
+Figure 6,26,Conf.,w/o Quality Cue,6,1774,463.2940,663.6221,0.8259270
+Figure 6,26,Conf.,w/o Quality Cue,7,1775,464.5461,667.3609,0.8223421
+Figure 6,26,Conf.,w/o Quality Cue,8,1776,464.2192,666.5909,0.8230804
+Figure 6,26,Conf.,w/o Quality Cue,9,1777,464.5738,661.9589,0.8275218
+Figure 6,26,Conf.,w/o Quality Cue,10,1778,464.5197,677.3179,0.8127949
+Figure 6,26,Conf.,w/o Quality Cue,11,1779,464.6114,670.1335,0.8196837
+Figure 6,26,Conf.,w/o Quality Cue,12,1780,464.1017,683.3796,0.8069828
+Figure 6,26,Conf.,w/o Quality Cue,13,1781,463.4261,663.9704,0.8255931
+Figure 6,26,Conf.,w/o Quality Cue,14,1782,464.3755,661.6428,0.8278248
+Figure 6,26,Conf.,w/o Quality Cue,15,1783,464.2849,672.2530,0.8176514
+Figure 6,26,Conf.,w/o Quality Cue,16,1784,464.5027,652.9437,0.8361659
+Figure 6,26,Conf.,w/o Quality Cue,17,1785,463.4789,679.2231,0.8109681
+Figure 6,26,Conf.,w/o Quality Cue,18,1786,463.5238,681.4628,0.8088206
+Figure 6,26,Conf.,w/o Quality Cue,19,1787,464.7677,665.6109,0.8240201
+Figure 6,26,Conf.,w/o Quality Cue,20,1788,464.5165,657.8893,0.8314239
+Figure 6,26,Conf.,w/o Quality Cue,21,1789,464.7996,651.9118,0.8371553
+Figure 6,26,Conf.,w/o Quality Cue,22,1790,464.5321,672.0250,0.8178700
+Figure 6,26,Conf.,w/o Quality Cue,23,1791,464.2432,657.5928,0.8317081
+Figure 6,26,Conf.,w/o Quality Cue,24,1792,464.3451,668.0792,0.8216534
+Figure 6,26,Conf.,w/o Quality Cue,25,1793,464.7654,669.3381,0.8204463
+Figure 6,26,Conf.,w/o Quality Cue,26,1794,464.2103,659.4234,0.8299529
+Figure 6,26,Conf.,w/o Quality Cue,27,1795,464.3062,661.5948,0.8278709
+Figure 6,26,Conf.,w/o Quality Cue,28,1796,463.4550,682.5143,0.8078125
+Figure 6,26,Conf.,w/o Quality Cue,29,1797,464.0227,653.8584,0.8352888
+Figure 6,26,Conf.,w/o Quality Cue,30,1798,464.4564,654.7637,0.8344208
+Figure 6,26,Conf.,w/o Teacher Feedback,1,1799,468.4294,631.1407,0.8570714
+Figure 6,26,Conf.,w/o Teacher Feedback,2,1800,468.3065,635.1267,0.8532495
+Figure 6,26,Conf.,w/o Teacher Feedback,3,1801,468.5061,636.6034,0.8518336
+Figure 6,26,Conf.,w/o Teacher Feedback,4,1802,468.3767,637.9951,0.8504992
+Figure 6,26,Conf.,w/o Teacher Feedback,5,1803,468.3292,643.7635,0.8449682
+Figure 6,26,Conf.,w/o Teacher Feedback,6,1804,468.7047,639.8146,0.8487546
+Figure 6,26,Conf.,w/o Teacher Feedback,7,1805,469.5685,651.5979,0.8374563
+Figure 6,26,Conf.,w/o Teacher Feedback,8,1806,468.8517,638.2933,0.8502132
+Figure 6,26,Conf.,w/o Teacher Feedback,9,1807,468.2809,645.7211,0.8430912
+Figure 6,26,Conf.,w/o Teacher Feedback,10,1808,468.0824,646.6805,0.8421713
+Figure 6,26,Conf.,w/o Teacher Feedback,11,1809,469.1899,635.9719,0.8524391
+Figure 6,26,Conf.,w/o Teacher Feedback,12,1810,468.6294,625.8588,0.8621360
+Figure 6,26,Conf.,w/o Teacher Feedback,13,1811,469.4147,629.8109,0.8583465
+Figure 6,26,Conf.,w/o Teacher Feedback,14,1812,469.1244,650.5762,0.8384360
+Figure 6,26,Conf.,w/o Teacher Feedback,15,1813,469.3689,645.7297,0.8430829
+Figure 6,26,Conf.,w/o Teacher Feedback,16,1814,468.4312,629.6236,0.8585261
+Figure 6,26,Conf.,w/o Teacher Feedback,17,1815,469.1831,645.6702,0.8431400
+Figure 6,26,Conf.,w/o Teacher Feedback,18,1816,468.4171,639.3470,0.8492029
+Figure 6,26,Conf.,w/o Teacher Feedback,19,1817,469.6244,632.8835,0.8554004
+Figure 6,26,Conf.,w/o Teacher Feedback,20,1818,469.0830,645.5522,0.8432532
+Figure 6,26,Conf.,w/o Teacher Feedback,21,1819,468.5252,636.5937,0.8518429
+Figure 6,26,Conf.,w/o Teacher Feedback,22,1820,468.4268,648.6032,0.8403277
+Figure 6,26,Conf.,w/o Teacher Feedback,23,1821,468.2863,642.4904,0.8461890
+Figure 6,26,Conf.,w/o Teacher Feedback,24,1822,469.1872,634.8048,0.8535582
+Figure 6,26,Conf.,w/o Teacher Feedback,25,1823,468.3360,650.7639,0.8382560
+Figure 6,26,Conf.,w/o Teacher Feedback,26,1824,469.0095,633.7979,0.8545237
+Figure 6,26,Conf.,w/o Teacher Feedback,27,1825,468.4181,637.6368,0.8508428
+Figure 6,26,Conf.,w/o Teacher Feedback,28,1826,469.1288,632.8633,0.8554198
+Figure 6,26,Conf.,w/o Teacher Feedback,29,1827,469.4023,635.6047,0.8527912
+Figure 6,26,Conf.,w/o Teacher Feedback,30,1828,469.3363,626.0914,0.8619130
+Figure 6,26,Conf.,Text + Behavior Only,1,1829,474.0753,639.0860,0.8494532
+Figure 6,26,Conf.,Text + Behavior Only,2,1830,473.0502,635.1392,0.8532375
+Figure 6,26,Conf.,Text + Behavior Only,3,1831,472.8725,640.1469,0.8484360
+Figure 6,26,Conf.,Text + Behavior Only,4,1832,473.9645,635.4996,0.8528920
+Figure 6,26,Conf.,Text + Behavior Only,5,1833,473.3732,639.0208,0.8495158
+Figure 6,26,Conf.,Text + Behavior Only,6,1834,473.4877,656.0408,0.8331962
+Figure 6,26,Conf.,Text + Behavior Only,7,1835,472.7701,647.3959,0.8414853
+Figure 6,26,Conf.,Text + Behavior Only,8,1836,473.1787,640.7609,0.8478473
+Figure 6,26,Conf.,Text + Behavior Only,9,1837,472.7746,649.6517,0.8393224
+Figure 6,26,Conf.,Text + Behavior Only,10,1838,474.2869,634.5532,0.8537994
+Figure 6,26,Conf.,Text + Behavior Only,11,1839,473.1497,626.7870,0.8612460
+Figure 6,26,Conf.,Text + Behavior Only,12,1840,473.7112,629.3900,0.8587501
+Figure 6,26,Conf.,Text + Behavior Only,13,1841,472.7841,641.3395,0.8472925
+Figure 6,26,Conf.,Text + Behavior Only,14,1842,473.9071,627.1208,0.8609259
+Figure 6,26,Conf.,Text + Behavior Only,15,1843,473.2922,638.3182,0.8501894
+Figure 6,26,Conf.,Text + Behavior Only,16,1844,474.3204,642.3711,0.8463033
+Figure 6,26,Conf.,Text + Behavior Only,17,1845,474.3029,644.6765,0.8440928
+Figure 6,26,Conf.,Text + Behavior Only,18,1846,473.2962,642.0823,0.8465803
+Figure 6,26,Conf.,Text + Behavior Only,19,1847,474.3259,642.7974,0.8458946
+Figure 6,26,Conf.,Text + Behavior Only,20,1848,474.4961,638.1368,0.8503633
+Figure 6,26,Conf.,Text + Behavior Only,21,1849,474.1907,638.2189,0.8502846
+Figure 6,26,Conf.,Text + Behavior Only,22,1850,474.2255,639.5332,0.8490244
+Figure 6,26,Conf.,Text + Behavior Only,23,1851,473.1598,635.9131,0.8524955
+Figure 6,26,Conf.,Text + Behavior Only,24,1852,473.7459,629.6246,0.8585252
+Figure 6,26,Conf.,Text + Behavior Only,25,1853,472.8347,631.6361,0.8565964
+Figure 6,26,Conf.,Text + Behavior Only,26,1854,472.8842,651.9478,0.8371208
+Figure 6,26,Conf.,Text + Behavior Only,27,1855,474.5010,660.8671,0.8285687
+Figure 6,26,Conf.,Text + Behavior Only,28,1856,473.2986,631.7632,0.8564746
+Figure 6,26,Conf.,Text + Behavior Only,29,1857,474.0526,650.9631,0.8380650
+Figure 6,26,Conf.,Text + Behavior Only,30,1858,474.1572,641.4340,0.8472019
+Figure 6,26,Conf.,Full MLBS-Net,1,1859,479.0187,595.5682,0.8911798
+Figure 6,26,Conf.,Full MLBS-Net,2,1860,479.2684,606.8719,0.8803413
+Figure 6,26,Conf.,Full MLBS-Net,3,1861,477.9160,603.8948,0.8831959
+Figure 6,26,Conf.,Full MLBS-Net,4,1862,477.5562,602.9643,0.8840881
+Figure 6,26,Conf.,Full MLBS-Net,5,1863,478.2195,607.9678,0.8792906
+Figure 6,26,Conf.,Full MLBS-Net,6,1864,477.7167,598.9996,0.8878896
+Figure 6,26,Conf.,Full MLBS-Net,7,1865,477.5241,603.8130,0.8832743
+Figure 6,26,Conf.,Full MLBS-Net,8,1866,478.1287,600.4310,0.8865172
+Figure 6,26,Conf.,Full MLBS-Net,9,1867,478.8858,608.6097,0.8786750
+Figure 6,26,Conf.,Full MLBS-Net,10,1868,478.4967,605.7936,0.8813752
+Figure 6,26,Conf.,Full MLBS-Net,11,1869,478.0434,598.5359,0.8883342
+Figure 6,26,Conf.,Full MLBS-Net,12,1870,478.6544,605.3893,0.8817629
+Figure 6,26,Conf.,Full MLBS-Net,13,1871,477.8990,592.2496,0.8943617
+Figure 6,26,Conf.,Full MLBS-Net,14,1872,477.5097,605.5570,0.8816021
+Figure 6,26,Conf.,Full MLBS-Net,15,1873,478.8511,601.6503,0.8853480
+Figure 6,26,Conf.,Full MLBS-Net,16,1874,478.5996,597.2205,0.8895955
+Figure 6,26,Conf.,Full MLBS-Net,17,1875,478.8475,611.9318,0.8754897
+Figure 6,26,Conf.,Full MLBS-Net,18,1876,477.5536,614.0746,0.8734351
+Figure 6,26,Conf.,Full MLBS-Net,19,1877,478.9813,612.6031,0.8748460
+Figure 6,26,Conf.,Full MLBS-Net,20,1878,478.5921,595.1555,0.8915755
+Figure 6,26,Conf.,Full MLBS-Net,21,1879,478.4917,606.5095,0.8806888
+Figure 6,26,Conf.,Full MLBS-Net,22,1880,478.6012,587.0482,0.8993491
+Figure 6,26,Conf.,Full MLBS-Net,23,1881,479.0301,606.5871,0.8806144
+Figure 6,26,Conf.,Full MLBS-Net,24,1882,478.5338,601.9014,0.8851072
+Figure 6,26,Conf.,Full MLBS-Net,25,1883,478.5231,593.4064,0.8932525
+Figure 6,26,Conf.,Full MLBS-Net,26,1884,479.2559,590.5031,0.8960364
+Figure 6,26,Conf.,Full MLBS-Net,27,1885,478.8375,590.1563,0.8963689
+Figure 6,26,Conf.,Full MLBS-Net,28,1886,478.2751,595.4949,0.8912501
+Figure 6,26,Conf.,Full MLBS-Net,29,1887,478.7492,596.6482,0.8901442
+Figure 6,26,Conf.,Full MLBS-Net,30,1888,478.1802,599.3486,0.8875550
